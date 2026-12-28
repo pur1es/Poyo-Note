@@ -14,7 +14,7 @@
 :root { --user-font: "Zen Maru Gothic", ui-rounded, "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif; }
 html,body{margin:0;min-height:100%;font-family:var(--user-font);color:var(--ink)}
 body{background:linear-gradient(140deg,#e8f4f7,#f5fafb 55%,#e5f1f5);transition:background .3s,color .3s;overflow-x:hidden}
-body.dark{color-scheme:dark;--bg:#17252d;--panel:rgba(31,48,58,.86);--panel2:#223640;--ink:#e3eef1;--muted:#a2b6bf;--line:rgba(167,203,215,.15);--accent:#80b9ce;--accent2:#294957;--shadow:0 18px 48px rgba(0,0,0,.25);--coin:#f3c169;--coinbg:#3a3222;background:linear-gradient(140deg,#15232b,#1d303a 60%,#172932)}
+/* Old dark */ body.old-dark{color-scheme:dark;--bg:#17252d;--panel:rgba(31,48,58,.86);--panel2:#223640;--ink:#e3eef1;--muted:#a2b6bf;--line:rgba(167,203,215,.15);--accent:#80b9ce;--accent2:#294957;--shadow:0 18px 48px rgba(0,0,0,.25);--coin:#f3c169;--coinbg:#3a3222;background:linear-gradient(140deg,#15232b,#1d303a 60%,#172932)}
 #rain{position:fixed;inset:0;width:100%;height:100%;pointer-events:auto;z-index:-1;opacity:.52}
 .app{max-width:1180px;margin:auto;padding:25px 22px 100px;position:relative}
 header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px;flex-wrap:wrap}
@@ -46,22 +46,22 @@ textarea{min-height:142px;resize:vertical;line-height:1.7}
 .filters{display:grid;grid-template-columns:1.3fr .8fr .9fr;gap:8px;margin-bottom:10px}.kana{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 15px}.kana button{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:9px;min-width:31px;padding:6px 7px;font-size:11px;cursor:pointer}.kana button.active{background:var(--accent2);color:var(--ink);border-color:var(--accent)}
 .notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.note{background:var(--panel);border:1px solid #ffffffc2;border-radius:18px;padding:16px;min-height:165px;box-shadow:0 9px 26px #547b8b12;display:flex;flex-direction:column;backdrop-filter:blur(12px);transition:border-color .2s}body.dark .note{border-color:var(--line)}
 .note.pinned{border-color:var(--accent);box-shadow:0 10px 28px rgba(111,163,181,.2)}
-.note[data-color="red"]{background:linear-gradient(135deg,rgba(242,213,213,.6),var(--panel))}
-.note[data-color="blue"]{background:linear-gradient(135deg,rgba(213,230,242,.6),var(--panel))}
-.note[data-color="green"]{background:linear-gradient(135deg,rgba(218,240,222,.6),var(--panel))}
-.note[data-color="yellow"]{background:linear-gradient(135deg,rgba(247,243,213,.6),var(--panel))}
-body.dark .note[data-color="red"]{background:linear-gradient(135deg,rgba(102,51,51,.6),var(--panel))}
-body.dark .note[data-color="blue"]{background:linear-gradient(135deg,rgba(51,77,102,.6),var(--panel))}
-body.dark .note[data-color="green"]{background:linear-gradient(135deg,rgba(51,102,68,.6),var(--panel))}
-body.dark .note[data-color="yellow"]{background:linear-gradient(135deg,rgba(102,94,51,.6),var(--panel))}
+
+
+
+
+body.dark 
+body.dark 
+body.dark 
+body.dark 
 .notehead{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:10px}.tag{font-size:10px;color:#548da1;background:var(--accent2);border-radius:99px;padding:4px 9px}.note time{font-size:9px;color:var(--muted)}.note h4{font-size:15px;margin:0 0 7px;overflow-wrap:anywhere}.note p{font-size:12px;line-height:1.75;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;margin:0;cursor:pointer}.notefoot{display:flex;gap:6px;margin-top:auto;padding-top:13px;flex-wrap:wrap}.notefoot button{border:1px solid var(--line);background:var(--panel2);color:var(--muted);padding:6px 9px;border-radius:9px;font-size:10px;cursor:pointer}.notefoot button.pin-active{background:var(--accent2);color:var(--ink);border-color:var(--accent)}
 .empty{grid-column:1/-1;border:1px dashed var(--line);border-radius:18px;text-align:center;padding:44px 15px;color:var(--muted);font-size:12px}.empty b{display:block;color:var(--ink);margin-bottom:6px;font-size:14px}
-.bottomgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.player{display:flex;align-items:center;gap:12px}.album{width:54px;height:54px;border-radius:16px;background:linear-gradient(145deg,#d4eef3,#a6cfdd);display:grid;place-items:center;color:#fff;font-size:22px;flex:none}.playerinfo{min-width:0;flex:1}.playerinfo b{font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.playerinfo small{font-size:10px;color:var(--muted)}.playercontrols{display:flex;gap:5px}.playercontrols button{border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:10px;padding:7px 9px;cursor:pointer;font-size:12px;display:flex;align-items:center;justify-content:center;}.playercontrols button.active-mode{background:var(--accent2);border-color:var(--accent)}.range{width:100%;accent-color:#83bfd1}
-.playlist{margin:10px 0 0;padding:0;list-style:none;max-height:155px;overflow-y:auto;display:grid;gap:6px}
-.playlist li{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);font-size:11px;cursor:pointer}
-.playlist li.active{border-color:var(--accent);background:var(--accent2);font-weight:700}
-.playlist li span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
-.playlist li button{border:0;background:transparent;color:var(--muted);cursor:pointer;font-size:12px;padding:2px 5px}
+
+
+
+
+
+
 .settingslist{display:grid;gap:10px}.setting{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12px}.setting small{display:block;color:var(--muted);font-size:10px;margin-top:3px}
 .switch{position:relative;width:43px;height:24px;flex:none}.switch input{opacity:0;width:0;height:0}.slider{position:absolute;inset:0;background:#b9cbd1;border-radius:99px;cursor:pointer;transition:.2s}.slider:before{content:"";position:absolute;width:18px;height:18px;left:3px;top:3px;background:white;border-radius:50%;transition:.2s}.switch input:checked+.slider{background:#83bfd1}.switch input:checked+.slider:before{transform:translateX(19px)}
 .modal{position:fixed;inset:0;background:#172b3580;display:none;align-items:center;justify-content:center;padding:18px;z-index:20;backdrop-filter: blur(4px);}.modal.show{display:flex}.modalbox{width:min(580px,100%);max-height:90vh;overflow:auto;background:var(--panel2);color:var(--ink);border-radius:22px;padding:22px;box-shadow:var(--shadow)}.modalbox h3{margin:0 0 8px}.modalbox p{font-size:12px;color:var(--muted);line-height:1.6}.modalactions{display:flex;justify-content:flex-end;gap:8px;margin-top:15px;flex-wrap:wrap}
@@ -81,14 +81,14 @@ body.dark .note[data-color="yellow"]{background:linear-gradient(135deg,rgba(102,
 .shopitem button.buy{background:var(--coinbg);border-color:rgba(230,162,60,.45);color:var(--coin);font-weight:700}
 .shoppreview-wrap{display:flex;gap:12px;align-items:center;background:var(--panel);border-radius:14px;padding:10px 14px;margin-top:10px;border:1px solid var(--line)}
 #shopPoyoSvg{width:60px;height:60px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.08))}
-.color-picker{display:flex;gap:6px;margin-bottom:12px}
-.color-btn{width:24px;height:24px;border-radius:50%;border:2px solid transparent;cursor:pointer;background:var(--panel);box-shadow:0 2px 5px rgba(0,0,0,.1)}
-.color-btn.active{border-color:var(--ink)}
-.color-btn[data-c="default"]{background:#fff}
-.color-btn[data-c="red"]{background:#ffeded}
-.color-btn[data-c="blue"]{background:#eef6fc}
-.color-btn[data-c="green"]{background:#eefcee}
-.color-btn[data-c="yellow"]{background:#fcfbed}
+
+
+
+
+
+
+
+
 /* Remove old drawCanvas style */
 .drawtools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}.drawtools input[type=color]{width:36px;height:34px;border:0;background:transparent}.drawtools input[type=range]{width:100px}
 footer{text-align:center;color:var(--muted);font-size:9px;letter-spacing:.13em;margin:28px 0 0}
@@ -113,7 +113,7 @@ footer{text-align:center;color:var(--muted);font-size:9px;letter-spacing:.13em;m
 /* Blush */
 .blush{opacity:0;transition:opacity .3s}
 .happy-eyes .blush{opacity:.8}
-@media(max-width:820px){.grid{grid-template-columns:1fr}.bottomgrid{grid-template-columns:1fr}.app{padding:17px 13px 100px}.panel{padding:16px}.hero{padding:20px}.notes{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.filters input{grid-column:1/-1}.clockbox{text-align:left}#mascotWrap{right:12px;bottom:12px}#mascotBtn{width:60px;height:60px}}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.app{padding:17px 13px 100px}.panel{padding:16px}.hero{padding:20px}.notes{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.filters input{grid-column:1/-1}.clockbox{text-align:left}#mascotWrap{right:12px;bottom:12px}#mascotBtn{width:60px;height:60px}}
 
 /* アクセシビリティ・視認性向上のための上書きスタイル */
 :root {
@@ -147,50 +147,11 @@ textarea { min-height: 180px !important; }
 .notefoot button { font-size: 13px !important; padding: 8px 12px !important; font-weight: bold; border-width: 2px !important; }
 .coinbadge { font-size: 16px !important; padding: 10px 18px !important; border-width: 2px !important; background: #fff7e6 !important; color: #d98d14 !important; border-color: #f3c169 !important; }
 .clockbox .time { font-size: 18px !important; }
-.playlist li { font-size: 14px !important; padding: 10px 14px !important; border-width: 2px !important; margin-bottom: 6px; }
-.playerinfo b { font-size: 15px !important; }
 .setting { font-size: 16px !important; font-weight: bold; }
 a { text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-/* 音楽プレイヤー用UIスタイル */
-.playercontrols button {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  font-size: 16px;
-  padding: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--panel2);
-  border: 1px solid var(--line);
-  color: var(--ink);
-  cursor: pointer;
-  transition: .2s;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-}
-.playercontrols button:hover {
-  background: var(--accent2);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-}
-.playercontrols button#playBtn {
-  background: var(--accent);
-  color: #fff;
-  border-color: var(--accent);
-  width: 44px;
-  height: 44px;
-  font-size: 18px;
-}
-.playercontrols button#playBtn:hover {
-  background: #5e9fb8;
-}
-.playercontrols button.active-mode {
-  background: var(--accent2);
-  border-color: var(--accent);
-  color: var(--accent);
-}
+
 
 /* レイヤー、お絵かき新機能、フレンド機能などの追加スタイル */
 .draw-tool-btn.active {
@@ -337,6 +298,13 @@ a:hover { text-decoration: underline; }
   min-width: 0;
 }
 
+
+body.theme-dark{color-scheme:dark;--bg:#17252d;--panel:rgba(31,48,58,.86);--panel2:#223640;--ink:#e3eef1;--muted:#a2b6bf;--line:rgba(167,203,215,.15);--accent:#80b9ce;--accent2:#294957;--shadow:0 18px 48px rgba(0,0,0,.25);--coin:#f3c169;--coinbg:#3a3222;background:linear-gradient(140deg,#15232b,#1d303a 60%,#172932)}
+body.theme-sakura{--bg:#fff0f5;--panel:rgba(255,255,255,.86);--panel2:#ffeef3;--ink:#6b4a55;--muted:#ad8996;--line:rgba(235,188,202,.4);--accent:#eba4b9;--accent2:#fce1e8;--shadow:0 16px 45px rgba(204,141,159,.12);background:linear-gradient(140deg,#ffe8ef,#fff8fa 55%,#ffdce7)}
+body.theme-ocean{--bg:#f0f8fa;--panel:rgba(255,255,255,.86);--panel2:#e6f3f7;--ink:#324a59;--muted:#819da8;--line:rgba(148,190,207,.3);--accent:#7fc0d9;--accent2:#d9f1fa;background:linear-gradient(140deg,#e4f4f7,#f2fbff 55%,#d8eff5)}
+body.theme-forest{--bg:#f2f7f2;--panel:rgba(255,255,255,.86);--panel2:#e8f2e9;--ink:#3a4f3c;--muted:#88a38c;--line:rgba(156,194,163,.3);--accent:#8ec49a;--accent2:#dcf0e1;background:linear-gradient(140deg,#e5f2e6,#f4fcf5 55%,#d6ebd8)}
+body.theme-cafe{--bg:#f7f4f0;--panel:rgba(255,255,255,.86);--panel2:#ebe5de;--ink:#54463d;--muted:#a19085;--line:rgba(204,186,173,.4);--accent:#c2a997;--accent2:#efe9e1;background:linear-gradient(140deg,#eee9e0,#fcfbf9 55%,#e8dfd3)}
+
 </style>
 </head>
 <body>
@@ -352,7 +320,7 @@ a:hover { text-decoration: underline; }
   </div>
   <div class="header-actions">
    
-   <button class="iconbtn" id="themeBtn" title="ダークモード">☾</button>
+   <button class="iconbtn" id="themeBtn" title="テーマ設定">🎨</button>
    <button class="btn primary" id="menuOpen" style="padding:10px 16px;">☰ メニュー</button>
   </div>
  </div>
@@ -372,16 +340,7 @@ a:hover { text-decoration: underline; }
     <div class="field"><label for="noteTag">タグ（任意）</label><input class="input" id="noteTag" maxlength="24" placeholder="例：お気に入り"></div>
    </div>
    
-   <div class="field">
-    <label>カードの色</label>
-    <div class="color-picker" id="colorPicker">
-     <div class="color-btn active" data-c="default" title="デフォルト"></div>
-     <div class="color-btn" data-c="red" title="赤"></div>
-     <div class="color-btn" data-c="blue" title="青"></div>
-     <div class="color-btn" data-c="green" title="緑"></div>
-     <div class="color-btn" data-c="yellow" title="黄"></div>
-    </div>
-   </div>
+
    <div class="field"><label for="noteBody"><span>本文</span><span id="charCount">0文字</span></label><textarea id="noteBody" placeholder="ここに自由に書いてみよう..."></textarea></div>
    <div class="form-actions"><button class="btn primary" type="submit" id="saveNote">＋ 保存する</button><button class="btn" type="button" id="cancelEdit" hidden>キャンセル</button></div>
    <div id="draftHint" class="hint" style="color:var(--accent);display:none;margin-top:4px">下書きを復元しました</div>
@@ -393,70 +352,6 @@ a:hover { text-decoration: underline; }
   <div class="sectionhead"><h3>あなたのノート</h3><span class="count" id="count">0 NOTES</span></div>
   <div class="filters"><input class="input" id="search" placeholder="⌕ タイトル・本文・タグを検索..."><select id="categoryFilter"><option value="">すべてのカテゴリー</option><option>日常</option><option>学校</option><option>アニメ</option><option>ゲーム</option><option>音楽</option><option>アイデア</option><option>買い物</option><option>勉強</option><option>その他</option></select><select id="sortMode"><option value="new">新しい順</option><option value="old">古い順</option><option value="az">あいうえお順</option><option value="za">あいうえお逆順</option></select></div>
   <div class="kana" id="kana"></div><div class="notes" id="notes"></div>
- </section>
-</div>
-<div class="bottomgrid">
- <section class="panel">
-  <h3>♪ Music player & Playlist</h3>
-  <div class="player">
-   <div class="album">♫</div>
-   <div class="playerinfo"><b id="trackName">好きなBGMを流そう</b><small id="trackSub">MP3・WAV・MIDI などに対応</small></div>
-   <div class="playercontrols">
-    <button id="shuffleBtn" title="シャッフル">🔀</button>
-    <button id="repeatBtn" title="リピート (オフ)">🔁</button>
-    <button id="prevBtn" title="前の曲">⏮</button>
-    <button id="playBtn" title="再生/一時停止">▶</button>
-    <button id="nextBtn" title="次の曲">⏭</button>
-    <button id="stopBtn" title="停止">■</button>
-   </div>
-  </div>
-  <div class="field" style="margin-top:20px">
- <label>プレイリストに音楽を追加</label>
- <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
-  <button type="button" class="btn primary" onclick="document.getElementById('musicFile').click()" style="width:100%;">＋ 音楽ファイルを選ぶ (MP3など)</button>
-  <input class="input" id="musicFile" type="file" accept="audio/*,.mid,.midi" multiple style="display:none">
- </div>
- <div class="hint" style="margin-top:12px; padding:14px; background:var(--panel2); border:2px solid var(--line); border-radius:12px;">
-  <b style="font-size:15px;color:var(--ink);">🎶 音楽を持っていない方へ</b><br>
-  安全に無料でダウンロードできるフリーBGMサイトです。スマホやPCに保存してから、上のボタンで追加してね。<br>
-  <a href="https://bgmer.net/" target="_blank" rel="noopener noreferrer" style="color:#4a7da3; font-weight:bold; display:inline-block; margin-top:8px;">🔗 BGMer (ポップで可愛い曲)</a><br>
-  <a href="https://dova-s.jp/" target="_blank" rel="noopener noreferrer" style="color:#4a7da3; font-weight:bold; display:inline-block; margin-top:6px;">🔗 DOVA-SYNDROME (定番サイト)</a>
- </div>
-</div>
-  <div class="field"><label><span>音量</span><span id="musicVolLabel">55%</span></label><input class="range" id="musicVolume" type="range" min="0" max="1" step=".01" value=".55"></div>
-  <ul class="playlist" id="playlistEl"></ul>
-  <audio id="audio"></audio>
-  <p class="hint">配布元の利用規約を確認して、許可された音源ファイルを追加してね。追加したプレイリストはこのブラウザに保存されます。</p>
- </section>
- <section class="panel">
-  <h3>☔ Rain & appearance</h3>
-  <div class="settingslist">
-   <div class="setting"><div>雨のアニメーション<small>背景にやさしい雨を降らせる</small></div><label class="switch"><input id="rainToggle" type="checkbox" checked><span class="slider"></span></label></div>
-   <div class="setting"><div>環境音<small>設定からいつでもオン・オフ</small></div><label class="switch"><input id="rainSoundToggle" type="checkbox"><span class="slider"></span></label></div>
-  </div>
-  <div class="field" style="margin-top:10px">
-   <label for="rainType">環境音の種類</label>
-   <select id="rainType">
-    <option value="soft">☔ やさしい小雨</option>
-    <option value="normal">☔ ふつうの雨</option>
-    <option value="heavy">☔ 土砂降り</option>
-    <option value="window">☔ 窓をたたく雨</option>
-    <option value="forest">☔ 森の雨音</option>
-    <option value="waves">🌊 寄せては返す波</option>
-    <option value="fire">🔥 焚き火</option>
-    <option value="wind">🍃 夜風</option>
-    <option value="cafe">☕ カフェ風（ざわめき）</option>
-   </select>
-  </div>
-  <div class="field">
-   <label for="rainVolume"><span>環境音の音量</span><span id="rainVolLabel">30%</span></label>
-   <input class="range" id="rainVolume" type="range" min="0" max="1" step=".01" value=".30">
-  </div>
-  <div class="settingslist">
-   <div class="setting"><div>ダークモード<small>落ち着いた夜色のテーマ</small></div><label class="switch"><input id="darkToggle" type="checkbox"><span class="slider"></span></label></div>
-   <div class="setting"><div>ミニキャラ（ぽよ）<small>右下でお喋り＆ぷかぷか動く</small></div><label class="switch"><input id="mascotToggle" type="checkbox" checked><span class="slider"></span></label></div>
-  </div>
-  <p class="hint">環境音はブラウザ内で合成して生成しています。最初の操作後に再生できます。</p>
  </section>
 </div>
 <footer>POYO NOTE · TAKE YOUR TIME</footer>
@@ -485,7 +380,7 @@ a:hover { text-decoration: underline; }
 
 <!-- Mini character (poyo) -->
 <div id="mascotWrap" aria-live="polite">
- <div id="mascotBubble"><span class="mname">ぽよ</span><span id="mascotText">やほー！ゆっくりしていってね</span>
+ <div id="mascotBubble"><div class="mname" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;"><span>ぽよ</span><span id="poyoLoveUI" style="color:#ff8fab; font-size:10px;">💖 Lv.1</span></div><span id="mascotText">やほー！ゆっくりしていってね</span>
  <div id="mascotMenu" style="display:none; gap:5px; margin-top:8px; flex-wrap:wrap; pointer-events:auto;">
   <button class="btn" style="padding:6px 10px;font-size:12px;border-color:var(--accent)" id="poyoTalkBtn">💬 はなす</button>
   <button class="btn" style="padding:6px 10px;font-size:12px;border-color:var(--accent)" id="poyoFeedBtn">🍙 ごはん(1🪙)</button>
@@ -638,6 +533,42 @@ a:hover { text-decoration: underline; }
   </div>
 </div>
 
+
+<!-- Mini Game Modal -->
+<div class="modal" id="gameModal">
+ <div class="modalbox" style="width: min(400px, 95vw); display:flex; flex-direction:column; padding:15px; align-items:center;">
+  <div style="display:flex; justify-content:space-between; width:100%; align-items:center; margin-bottom:10px;">
+   <h3 style="margin:0;">🎮 ぽよロード</h3>
+   <div style="font-weight:bold; color:var(--accent);">スコア: <span id="gameScore">0</span>m</div>
+  </div>
+  <canvas id="gameCanvas" width="300" height="400" style="background:#a5d6a7; border-radius:8px; box-shadow:inset 0 0 10px rgba(0,0,0,0.1); touch-action:none;"></canvas>
+  <div id="gameOverText" style="display:none; color:var(--danger); font-weight:bold; margin-top:10px;">ゲームオーバー！タップしてリトライ</div>
+  <div class="dpad" style="display:grid; grid-template-columns:50px 50px 50px; gap:5px; margin-top:15px; margin-bottom:10px;">
+   <div></div><button class="btn" id="btnUp" style="padding:10px; font-size:20px;">⬆️</button><div></div>
+   <button class="btn" id="btnLeft" style="padding:10px; font-size:20px;">⬅️</button>
+   <button class="btn" id="btnDown" style="padding:10px; font-size:20px;">⬇️</button>
+   <button class="btn" id="btnRight" style="padding:10px; font-size:20px;">➡️</button>
+  </div>
+  <button class="btn primary" id="closeGameBtn" style="width:100%; padding:10px;">閉じる</button>
+ </div>
+</div>
+
+
+<!-- Rewards Modal -->
+<div class="modal" id="rewardsModal">
+ <div class="modalbox" style="width: min(400px, 95vw); display:flex; flex-direction:column; padding:15px; max-height:85vh;">
+  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+   <h3 style="margin:0;">💖 なかよしレベル報酬一覧</h3>
+   <div style="font-size:12px; font-weight:bold; color:var(--accent);" id="currentLoveLvDisp">Lv.1</div>
+  </div>
+  <p style="font-size:12px; color:var(--muted); margin-top:0;">レベルを上げるとコインや限定衣装がもらえるよ！</p>
+  <div id="rewardsList" style="flex:1; overflow-y:auto; border:1px solid var(--line); border-radius:12px; background:var(--panel); padding:10px;">
+   <!-- JSで生成 -->
+  </div>
+  <button class="btn primary" id="closeRewardsBtn" style="width:100%; padding:10px; margin-top:15px;" data-close="rewardsModal">閉じる</button>
+ </div>
+</div>
+
 <!-- メニューモーダル -->
 <div class="modal" id="menuModal">
  <div class="modalbox" style="width: min(380px, 95vw);">
@@ -657,8 +588,10 @@ a:hover { text-decoration: underline; }
   </div>
 
   <div style="display:flex; flex-direction:column; gap:12px;">
+   <button class="btn" id="menuMiniGame" style="justify-content:flex-start; font-size:16px; padding:16px; border-color:var(--accent);">🎮 ミニゲーム (ぽよロード)</button>
    <button class="btn" id="menuDraw" style="justify-content:flex-start; font-size:16px; padding:16px; border-color:var(--accent);">✎ フルスクリーンお絵描き</button>
    <button class="btn" id="menuFriends" style="justify-content:flex-start; font-size:16px; padding:16px;">👥 フレンド＆チャット</button>
+   <button class="btn" id="menuRewards" style="justify-content:flex-start; font-size:16px; padding:16px;">🎁 なかよし度 報酬一覧</button>
    <button class="btn" id="menuShop" style="justify-content:flex-start; font-size:16px; padding:16px;">👗 ぽよの衣装ショップ</button>
    <button class="btn" id="menuSettings" style="justify-content:flex-start; font-size:16px; padding:16px;">⚙ アプリ設定・カスタマイズ</button>
    <button class="btn" id="menuLogin" style="justify-content:flex-start; font-size:16px; padding:16px;">☁️ アカウント / ログイン</button>
@@ -674,9 +607,37 @@ a:hover { text-decoration: underline; }
 <div class="modal" id="settingsModal"><div class="modalbox">
  <h3>設定</h3>
  <div class="settingslist">
-  <div class="setting"><div>ダークモード<small>画面の色を切り替える</small></div><label class="switch"><input id="darkToggle2" type="checkbox"><span class="slider"></span></label></div>
+  <div class="field" style="margin-bottom:12px;">
+  <label>テーマカラー<small style="color:var(--muted); font-weight:normal;">アプリ全体の色合い</small></label>
+  <select id="themeSelect" class="input">
+   <option value="light">☁️ ライト（デフォルト）</option>
+   <option value="dark">🌙 ダーク（夜用）</option>
+   <option value="sakura">🌸 さくら（ピンク）</option>
+   <option value="ocean">🌊 オーシャン（ブルー）</option>
+   <option value="forest">🍃 フォレスト（グリーン）</option>
+   <option value="cafe">☕ カフェ（ブラウン）</option>
+  </select>
+ </div>
   <div class="setting"><div>雨の背景<small>雨の動きを表示する</small></div><label class="switch"><input id="rainToggle2" type="checkbox" checked><span class="slider"></span></label></div>
   <div class="setting"><div>環境音<small>雨や波などの音を再生する</small></div><label class="switch"><input id="rainSoundToggle2" type="checkbox"><span class="slider"></span></label></div>
+  <div class="field" style="margin-top:8px; padding-left:12px; border-left:2px solid var(--line);">
+   <label style="margin-bottom:6px">環境音の種類</label>
+   <select id="rainType" class="input" style="padding:8px; font-size:14px !important;">
+    <option value="soft">🌧️ しとしと雨</option>
+    <option value="normal">☔ ふつうの雨</option>
+    <option value="heavy">⛈️ どしゃぶり</option>
+    <option value="window">🪟 窓辺の雨</option>
+    <option value="forest">🍃 森の雨</option>
+    <option value="waves">🌊 波の音</option>
+    <option value="fire">🔥 たき火</option>
+    <option value="wind">🌬️ 風の音</option>
+    <option value="cafe">☕ カフェのざわめき</option>
+   </select>
+   <label style="display:flex; justify-content:space-between; align-items:center; margin-top:8px; font-size:12px;">
+    <span>音量: <span id="rainVolLabel">30%</span></span>
+    <input id="rainVolume" type="range" min="0" max="1" step="0.05" value="0.30" style="width:120px;">
+   </label>
+  </div>
   <div class="setting"><div>ミニキャラ表示<small>右下のぽよを表示する</small></div><label class="switch"><input id="mascotToggle2" type="checkbox" checked><span class="slider"></span></label></div>
   <div class="setting"><div>自動お喋り<small>たまに自動でひとこと呟く</small></div><label class="switch"><input id="mascotTalkToggle" type="checkbox" checked><span class="slider"></span></label></div>
  </div>
@@ -775,7 +736,7 @@ a:hover { text-decoration: underline; }
 <script>
 const $=id=>document.getElementById(id), KEY='poyo-note-v1', TRASH_KEY='poyo-trash-v1', DRAFT_KEY='poyo-draft-v1';
 let notes=JSON.parse(localStorage.getItem(KEY)||'[]'), trash=JSON.parse(localStorage.getItem(TRASH_KEY)||'[]'), editing=null, kanaChoice='', detailNoteId=null;
-let noteColor='default';
+
 const saveLocal=()=>localStorage.setItem(KEY,JSON.stringify(notes));
 const saveTrash=()=>localStorage.setItem(TRASH_KEY,JSON.stringify(trash));
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -790,6 +751,7 @@ function trackTypingForCoins() {
     coins += 10;
     saveEconomy();
     mascotSay('100文字書いたね！10コインプレゼント！🪙');
+    addPoyoLove(1);
     poyoHappy();
   }
 }
@@ -805,17 +767,22 @@ $('saveCustomLinesBtn').onclick=()=>{
 
 const appDescriptionLines = [
   "右上のメニューから、お絵かきや着せ替えができるよ！",
-  "音楽プレイヤーで、お気に入りの曲を流しながら作業できるんだ♪",
   "100文字書くごとに、10コインもらえるよ🪙",
   "ぽよの衣装ショップで、かわいい服をゲットしてね👗",
   "ポッピーGPTとお話ししたり、フレンドを探したりできるよ！",
-  "ノートの色は、作成時にカラーパレットから選べるよ🎨",
   "お絵かき機能はレイヤーも使える本格派だよ🖌️"
 ];
 
 /* Coins, Costumes & Login Bonus */
 const COSTUMES=[
  {id:'none',name:'ふつうのぽよ',rarity:'common',price:0,icon:'☁️',back:'<circle cx="52" cy="18" r="4" fill="#a9d9e5"/>',front:''},
+ 
+ {id:'heart_pin',name:'ハートのピン留め',rarity:'rare',price:-1,icon:'💝',back:'',front:'<circle cx="36" cy="35" r="4" fill="#ff4d6d"/><circle cx="44" cy="35" r="4" fill="#ff4d6d"/><path d="M32 35 Q40 45 48 35 Z" fill="#ff4d6d"/>', isLoveReward: true},
+ {id:'pendant',name:'なかよしペンダント',rarity:'rare',price:-1,icon:'💎',back:'',front:'<path d="M40 50 L60 50 L50 65 Z" fill="#4dffb8"/><circle cx="50" cy="55" r="3" fill="#ffffff"/><path d="M30 30 C 40 50 60 50 70 30" fill="none" stroke="#d4a017" stroke-width="1.5"/>', isLoveReward: true},
+ {id:'poyo_doll',name:'ぽよのぬいぐるみ',rarity:'super',price:-1,icon:'🧸',back:'',front:'<circle cx="70" cy="65" r="10" fill="#ffffff" stroke="#8fc7d9" stroke-width="2"/><circle cx="67" cy="63" r="1" fill="#344957"/><circle cx="73" cy="63" r="1" fill="#344957"/><path d="M69 66 Q70 68 71 66" fill="none" stroke="#344957" stroke-width="1"/><ellipse cx="65" cy="66" rx="1.5" ry="1" fill="#ff9eb3"/><ellipse cx="75" cy="66" rx="1.5" ry="1" fill="#ff9eb3"/>', isLoveReward: true},
+ {id:'flower_crown',name:'はなかんむり',rarity:'super',price:-1,icon:'🌸',back:'<circle cx="35" cy="18" r="5" fill="#ff8fab"/><circle cx="48" cy="12" r="5" fill="#ff8fab"/><circle cx="62" cy="12" r="5" fill="#ff8fab"/><circle cx="75" cy="18" r="5" fill="#ff8fab"/><circle cx="35" cy="18" r="2" fill="#fff"/><circle cx="48" cy="12" r="2" fill="#fff"/><circle cx="62" cy="12" r="2" fill="#fff"/><circle cx="75" cy="18" r="2" fill="#fff"/>',front:'', isLoveReward: true},
+ {id:'love_aura',name:'ずっといっしょオーラ',rarity:'super',price:-1,icon:'✨',back:'<circle cx="50" cy="45" r="45" fill="none" stroke="#ffeb3b" stroke-width="2" stroke-dasharray="5 5"><animateTransform attributeName="transform" type="rotate" from="0 50 45" to="360 50 45" dur="10s" repeatCount="indefinite"/></circle><circle cx="50" cy="45" r="40" fill="none" stroke="#ff9eb3" stroke-width="2" stroke-dasharray="3 7"><animateTransform attributeName="transform" type="rotate" from="360 50 45" to="0 50 45" dur="8s" repeatCount="indefinite"/></circle>',front:'', isLoveReward: true},
+
  {id:'ribbon',name:'あかいリボン',rarity:'common',price:10,icon:'🎀',back:'<path d="M40 24 L50 30 L40 36 Z M64 24 L54 30 L64 36 Z" fill="#e87a90"/><circle cx="52" cy="30" r="3.5" fill="#f7a6b6"/>',front:''},
  {id:'beret',name:'ベレーぼう',rarity:'common',price:15,icon:'🎨',back:'<ellipse cx="52" cy="28" rx="22" ry="8" fill="#5e7f8c"/><circle cx="52" cy="19" r="3.2" fill="#46636e"/>',front:''},
  {id:'glasses',name:'まるめがね',rarity:'common',price:20,icon:'👓',back:'<circle cx="52" cy="18" r="4" fill="#a9d9e5"/>',front:'<circle cx="40" cy="52" r="7.5" fill="none" stroke="#455a64" stroke-width="2.2"/><circle cx="60" cy="52" r="7.5" fill="none" stroke="#455a64" stroke-width="2.2"/><line x1="47.5" y1="52" x2="52.5" y2="52" stroke="#455a64" stroke-width="2.2"/>'},
@@ -833,8 +800,6 @@ const COSTUMES=[
 let coins=Number(localStorage.getItem('poyo-coins')||0);
 let owned=JSON.parse(localStorage.getItem('poyo-owned')||'["none"]');
 let equipped=localStorage.getItem('poyo-equipped')||'none';
-let charProgress=Number(localStorage.getItem('poyo-char-prog')||0);
-let lastBodyLen=0;
 let previewId=equipped;
 
 /* プロフィールデータ */
@@ -856,16 +821,14 @@ function updateMenuProfileUI() {
 }
 
 function updateCoinUI(){
- if($('coinCount')) $('coinCount').textContent=coins;
- if($('coinCountMenu')) $('coinCountMenu').textContent=coins;
+  if($('coinCountMenu')) $('coinCountMenu').textContent=coins;
  if($('shopCoinCount')) $('shopCoinCount').textContent=coins;
 }
 function saveEconomy(){
  localStorage.setItem('poyo-coins',String(coins));
  localStorage.setItem('poyo-owned',JSON.stringify(owned));
  localStorage.setItem('poyo-equipped',equipped);
- localStorage.setItem('poyo-char-prog',String(charProgress));
- updateCoinUI();
+  updateCoinUI();
 }
 function applyCostume(){
  const c=COSTUMES.find(x=>x.id===equipped)||COSTUMES[0];
@@ -914,7 +877,7 @@ function setPreview(id){
 }
 function renderShop(){
  $('shopCoinCount').textContent=coins;
- $('shopGrid').innerHTML=COSTUMES.map(c=>{
+ $('shopGrid').innerHTML=COSTUMES.filter(c => !c.isLoveReward).map(c=>{
   const isOwned=owned.includes(c.id), isEq=equipped===c.id;
   const rClass=c.rarity==='super'?'r-super':c.rarity==='rare'?'r-rare':'r-common';
   const rLabel=c.rarity==='super'?'SUPER RARE':c.rarity==='rare'?'RARE':'NORMAL';
@@ -990,6 +953,87 @@ const feedReplies=[
  'もっと食べたくなっちゃうな😋'
 ];
 let bubbleTimer=null, talkInterval=null, happyTimer=null;
+
+
+/* Friendship System & Rewards */
+let poyoLove = Number(localStorage.getItem('poyo-love')||0);
+let poyoLevel = 1 + Math.floor(Math.sqrt(poyoLove / 3));
+if (poyoLevel > 50) poyoLevel = 50;
+
+function getLevelReward(lv) {
+  if (lv === 10) return { id: 'heart_pin', coin: 50 };
+  if (lv === 20) return { id: 'pendant', coin: 100 };
+  if (lv === 30) return { id: 'poyo_doll', coin: 150 };
+  if (lv === 40) return { id: 'flower_crown', coin: 200 };
+  if (lv === 50) return { id: 'love_aura', coin: 300 };
+  return { coin: lv * 5 };
+}
+
+function renderRewardsList() {
+  if(!$('rewardsList')) return;
+  let html = '';
+  for(let i = 2; i <= 50; i++) {
+    let r = getLevelReward(i);
+    let isReached = poyoLevel >= i;
+    let cost = COSTUMES.find(c => c.id === r.id);
+    html += `<div style="display:flex; justify-content:space-between; padding: 12px 10px; border-bottom:1px solid var(--line); align-items:center; ${isReached ? 'background:var(--accent2); color:var(--ink);' : 'opacity:0.6;'}">
+      <div style="font-weight:bold; width:60px;">Lv.${i} ${isReached ? '✅' : ''}</div>
+      <div style="flex:1; text-align:right; font-size:13px; font-weight:bold;">
+        ${r.coin > 0 ? `<span style="color:var(--coin);">🪙 ${r.coin}</span>` : ''}
+        ${cost ? `<span style="margin-left:8px; background:var(--panel); padding:4px 8px; border-radius:10px; border:1px solid var(--accent); color:var(--accent); font-size:12px;">🎁 ${cost.icon} ${cost.name}</span>` : ''}
+      </div>
+    </div>`;
+  }
+  $('rewardsList').innerHTML = html;
+  if($('currentLoveLvDisp')) $('currentLoveLvDisp').textContent = `現在: Lv.${poyoLevel}`;
+}
+
+function addPoyoLove(amount) {
+  if (poyoLevel >= 50) return; // MAX
+  let oldLevel = poyoLevel;
+  poyoLove += amount;
+  localStorage.setItem('poyo-love', String(poyoLove));
+  
+  poyoLevel = 1 + Math.floor(Math.sqrt(poyoLove / 3));
+  if (poyoLevel > 50) poyoLevel = 50;
+  
+  if($('poyoLoveUI')) $('poyoLoveUI').innerHTML = `💖 Lv.${poyoLevel}`;
+  
+  if(poyoLevel > oldLevel) {
+    let totalCoins = 0;
+    let earnedCostumes = [];
+    for(let l = oldLevel + 1; l <= poyoLevel; l++) {
+      let r = getLevelReward(l);
+      totalCoins += r.coin;
+      if (r.id) {
+         earnedCostumes.push(r.id);
+         if (!owned.includes(r.id)) owned.push(r.id);
+      }
+    }
+    
+    setTimeout(() => {
+      let text = `わーい！なかよしレベルが【Lv.${poyoLevel}】に上がったよ！🎉\nお祝いに ${totalCoins} コイン`;
+      if (earnedCostumes.length > 0) text += `と特別な衣装`;
+      text += `をプレゼント！🎁`;
+      mascotSay(text);
+      
+      coins += totalCoins;
+      saveEconomy();
+      poyoHappy();
+      renderRewardsList(); // UI更新
+      
+      const msg = document.createElement('div');
+      msg.className = 'hero-msg';
+      msg.textContent = `💖 レベルUP! +${totalCoins}🪙 ${earnedCostumes.length ? '👗' : ''}`;
+      if($('heroSec')) $('heroSec').appendChild(msg);
+      setTimeout(()=>msg.remove(), 3500);
+    }, 4500);
+  }
+}
+// Init UI
+if($('poyoLoveUI')) $('poyoLoveUI').innerHTML = `💖 Lv.${poyoLevel}`;
+
+
 function poyoHappy(){
  $('mascotSvg').classList.add('happy-eyes');
  clearTimeout(happyTimer);
@@ -1007,7 +1051,9 @@ function mascotSay(text){
   if(h>=0&&h<4) allLines.push('こんな時間まで起きてるの？無理しないでね');
   if(h>=22||h<2) allLines.push('そろそろ寝るじゅんびしようね');
   if(rainOn) allLines.push('雨の音、落ち着くね','雨といっしょにゆっくりしよう');
-  if(audio.src && !audio.paused) allLines.push('いい曲だね〜♪');
+  if(poyoLevel >= 3) allLines.push('あなたといると、すごくほっとするよ☁️');
+  if(poyoLevel >= 6) allLines.push('いつもいっしょにいてくれて、うれしいな💕', 'えへへ、ぽよは今とっても幸せだよ✨');
+  
   
   // たまにアプリの説明をする
   if(Math.random() < 0.3) {
@@ -1044,13 +1090,14 @@ $('mascotBtn').onclick=(e)=>{e.stopPropagation(); mascotSay();
 $('poyoTalkBtn').onclick = (e) => {
  e.stopPropagation();
  $('mascotMenu').style.display = 'none';
+ addPoyoLove(1);
  mascotSay();
 };
 
 $('poyoFeedBtn').onclick = (e) => {
  e.stopPropagation();
  if(coins < 1) { mascotSay('コインが足りないよ〜🪙'); return; }
- coins -= 1; saveEconomy();
+ coins -= 1; saveEconomy(); addPoyoLove(3);
  mascotSay(feedReplies[Math.floor(Math.random() * feedReplies.length)]);
  poyoHappy();
  $('mascotMenu').style.display = 'none';
@@ -1083,12 +1130,13 @@ document.querySelectorAll('.j-hand').forEach(btn => {
    result = 'ぽよの勝ち！やったー！';
    poyoHappy();
   }
+  addPoyoLove(2);
   mascotSay(`ぽよは「${poyo}」！ ${result}`);
  };
 });
 
 
-['mascotToggle','mascotToggle2'].forEach(id=>$(id).onchange=e=>setMascotVisible(e.target.checked));
+['mascotToggle2'].forEach(id=>{if($(id)) $(id).onchange=e=>setMascotVisible(e.target.checked)});
 $('mascotTalkToggle').onchange=e=>setMascotTalk(e.target.checked);
 setMascotVisible(localStorage.getItem('poyo-mascot')!=='0');
 setMascotTalk(localStorage.getItem('poyo-mascot-talk')!=='0');
@@ -1101,7 +1149,7 @@ function saveDraft(){
   title:$('noteTitle').value,
   cat:$('noteCategory').value,
   tag:$('noteTag').value,
-  color:noteColor,
+  
   body:$('noteBody').value
  };
  if(draft.title||draft.body) localStorage.setItem(DRAFT_KEY,JSON.stringify(draft));
@@ -1122,7 +1170,7 @@ function restoreDraft(){
    $('noteCategory').value=d.cat||'その他';
    $('noteTag').value=d.tag||'';
    $('noteBody').value=d.body||'';
-   setColor(d.color||'default');
+   
    updateCharCount();
    $('draftHint').style.display='block';
    setTimeout(()=>$('draftHint').style.display='none',4000);
@@ -1144,17 +1192,6 @@ function rowFor(str){
 function sortText(a,b){return a.localeCompare(b,'ja',{sensitivity:'base'})}
 function renderKana(){const all=['すべて',...kanaRows,'その他'];$('kana').innerHTML=all.map(k=>`<button class="${(kanaChoice===''&&k==='すべて')||kanaChoice===k?'active':''}" data-kana="${k}">${k}</button>`).join('')}
 
-function setColor(c){
- noteColor=c;
- document.querySelectorAll('.color-btn').forEach(b=>{
-  b.classList.remove('active');
-  if(b.dataset.c===c)b.classList.add('active');
- });
- saveDraft();
-}
-$('colorPicker').addEventListener('click',e=>{
- if(e.target.classList.contains('color-btn'))setColor(e.target.dataset.c);
-});
 
 function render(){
  const q=$('search').value.trim().toLowerCase(),cat=$('categoryFilter').value,mode=$('sortMode').value;
@@ -1171,14 +1208,14 @@ function render(){
 function updateCharCount(){
  const len=$('noteBody').value.length;
  $('charCount').textContent=`${len}文字`;
- lastBodyLen=len;
+ 
 }
 
-function resetForm(){editing=null;$('noteForm').reset();lastBodyLen=0;$('charCount').textContent='0文字';setColor('default');$('formTitle').textContent='新しいノートを書く';$('saveNote').textContent='＋ 保存する';$('cancelEdit').hidden=true;localStorage.removeItem(DRAFT_KEY);}
+function resetForm(){editing=null;$('noteForm').reset();$('charCount').textContent='0文字';$('formTitle').textContent='新しいノートを書く';$('saveNote').textContent='＋ 保存する';$('cancelEdit').hidden=true;localStorage.removeItem(DRAFT_KEY);}
 
 $('noteForm').addEventListener('submit',e=>{
  e.preventDefault();let title=$('noteTitle').value.trim();if(!title)return;
- let obj={title,body:$('noteBody').value,category:$('noteCategory').value,tag:$('noteTag').value.trim(),color:noteColor,updated:Date.now()};
+ let obj={title,body:$('noteBody').value,category:$('noteCategory').value,tag:$('noteTag').value.trim(),updated:Date.now()};
  if(editing){
   let n=notes.find(x=>x.id===editing);if(n)Object.assign(n,obj);
   mascotSay('書き直せたね！');
@@ -1203,7 +1240,7 @@ function openDetail(id){
 $('detailEditBtn').onclick=()=>{
  const id=detailNoteId;closeModal('detailModal');
  const n=notes.find(x=>x.id===id);if(!n)return;
- editing=n.id;$('noteTitle').value=n.title;$('noteBody').value=n.body;lastBodyLen=(n.body||'').length;$('charCount').textContent=`${lastBodyLen}文字`;$('noteCategory').value=n.category||'その他';$('noteTag').value=n.tag||'';setColor(n.color||'default');$('formTitle').textContent='ノートを編集';$('saveNote').textContent='変更を保存';$('cancelEdit').hidden=false;window.scrollTo({top:0,behavior:'smooth'});
+ editing=n.id;$('noteTitle').value=n.title;$('noteBody').value=n.body;$('charCount').textContent=`${lastBodyLen}文字`;$('noteCategory').value=n.category||'その他';$('noteTag').value=n.tag||'';$('formTitle').textContent='ノートを編集';$('saveNote').textContent='変更を保存';$('cancelEdit').hidden=false;window.scrollTo({top:0,behavior:'smooth'});
 };
 
 /* Trash functionality */
@@ -1228,7 +1265,7 @@ $('notes').addEventListener('click',e=>{
  let dt=e.target.closest('[data-detail]'),pin=e.target.closest('[data-pin]'),ed=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');
  if(dt){openDetail(dt.dataset.detail);return}
  if(pin){let n=notes.find(x=>x.id===pin.dataset.pin);if(!n)return;n.pinned=!n.pinned;saveLocal();render();mascotSay(n.pinned?'一番上に固定したよ':'固定をはずしたよ');return}
- if(ed){let n=notes.find(x=>x.id===ed.dataset.edit);if(!n)return;editing=n.id;$('noteTitle').value=n.title;$('noteBody').value=n.body;lastBodyLen=(n.body||'').length;$('charCount').textContent=`${lastBodyLen}文字`;$('noteCategory').value=n.category||'その他';$('noteTag').value=n.tag||'';setColor(n.color||'default');$('formTitle').textContent='ノートを編集';$('saveNote').textContent='変更を保存';$('cancelEdit').hidden=false;window.scrollTo({top:0,behavior:'smooth'})}
+ if(ed){let n=notes.find(x=>x.id===ed.dataset.edit);if(!n)return;editing=n.id;$('noteTitle').value=n.title;$('noteBody').value=n.body;$('charCount').textContent=`${lastBodyLen}文字`;$('noteCategory').value=n.category||'その他';$('noteTag').value=n.tag||'';$('formTitle').textContent='ノートを編集';$('saveNote').textContent='変更を保存';$('cancelEdit').hidden=false;window.scrollTo({top:0,behavior:'smooth'})}
  if(del){
   let n=notes.find(x=>x.id===del.dataset.delete);
   if(n&&confirm(`「${n.title}」をゴミ箱に移動する？`)){
@@ -1276,6 +1313,7 @@ document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>closeModal(b.
 $('menuOpen').onclick=()=>showModal('menuModal');
 $('menuDraw').onclick=()=>{ closeModal('menuModal'); showModal('drawModal'); };
 $('menuFriends').onclick=()=>{ closeModal('menuModal'); renderFriends(); showModal('friendsModal'); };
+$('menuRewards').onclick=()=>{ closeModal('menuModal'); renderRewardsList(); showModal('rewardsModal'); };
 $('menuShop').onclick=()=>{ closeModal('menuModal'); previewId=equipped; renderShop(); showModal('shopModal'); };
 $('menuSettings').onclick=()=>{ closeModal('menuModal'); showModal('settingsModal'); };
 $('menuLogin').onclick=()=>{ closeModal('menuModal'); showModal('loginModal'); };
@@ -1308,15 +1346,18 @@ $('saveProfileBtn').onclick = () => {
 };
 
 
-['menuModal','loginModal','settingsModal','drawModal','detailModal','shopModal','trashModal','friendsModal', 'profileModal'].forEach(id=>$(id).addEventListener('click',e=>{if(e.target===$(id))closeModal(id)}));
+['menuModal','loginModal','settingsModal','drawModal','detailModal','shopModal','trashModal','friendsModal', 'profileModal', 'rewardsModal'].forEach(id=>$(id).addEventListener('click',e=>{if(e.target===$(id))closeModal(id)}));
 $('signupBtn').onclick=$('signinBtn').onclick=()=>{$('authStatus').textContent='ログイン機能はまだ未接続です。Firebaseのプロジェクト設定を追加すると有効になります。'};
 
-function setDark(v){document.body.classList.toggle('dark',v);$('darkToggle').checked=$('darkToggle2').checked=v;$('themeBtn').textContent=v?'☀':'☾';localStorage.setItem('poyo-dark',v?'1':'0')}
-function setRain(v){$('rainToggle').checked=$('rainToggle2').checked=v;$('rain').style.display=v?'block':'none';localStorage.setItem('poyo-rain',v?'1':'0')}
-$('themeBtn').onclick=()=>setDark(!document.body.classList.contains('dark'));
-['darkToggle','darkToggle2'].forEach(id=>$(id).onchange=e=>setDark(e.target.checked));
-['rainToggle','rainToggle2'].forEach(id=>$(id).onchange=e=>setRain(e.target.checked));
-setDark(localStorage.getItem('poyo-dark')==='1');setRain(localStorage.getItem('poyo-rain')!=='0');
+function setTheme(t){
+  document.body.className = document.body.className.replace(/theme-\w+/g, '').trim();
+  if(t !== 'light' && t) document.body.classList.add('theme-' + t);
+  if($('themeSelect')) $('themeSelect').value = t;
+  localStorage.setItem('poyo-theme', t);
+}
+$('themeBtn').onclick=()=>{ closeModal('menuModal'); showModal('settingsModal'); };
+if($('themeSelect')) $('themeSelect').onchange = (e) => setTheme(e.target.value);
+setTheme(localStorage.getItem('poyo-theme') || 'light');setRain(localStorage.getItem('poyo-rain')!=='0');
 
 /* Rain animation */
 const rc=$('rain'),ctx=rc.getContext('2d');let drops=[];
@@ -1357,223 +1398,18 @@ async function startRainSound(){
   rainSource.start();rainOn=true;
   mascotSay('雨の音、いいねぇ…');poyoHappy();
  }catch(e){
-  $('rainSoundToggle').checked=$('rainSoundToggle2').checked=false;
+  if($('rainSoundToggle')) $('rainSoundToggle').checked=false; $('rainSoundToggle2').checked=false;
   alert('このブラウザでは雨音を再生できませんでした。');
  }
 }
 function stopRainSound(){if(rainSource){try{rainSource.stop()}catch{}rainSource.disconnect();rainSource=null}rainOn=false}
-function rainSwitch(v){$('rainSoundToggle').checked=$('rainSoundToggle2').checked=v;if(v)startRainSound();else stopRainSound()}
-$('rainSoundToggle').onchange=e=>rainSwitch(e.target.checked);$('rainSoundToggle2').onchange=e=>rainSwitch(e.target.checked);
+function rainSwitch(v){if($('rainSoundToggle')) $('rainSoundToggle').checked=v; $('rainSoundToggle2').checked=v;if(v)startRainSound();else stopRainSound()}
+if($('rainSoundToggle')) $('rainSoundToggle').onchange=e=>rainSwitch(e.target.checked); $('rainSoundToggle2').onchange=e=>rainSwitch(e.target.checked);
 $('rainType').value=localStorage.getItem('poyo-rain-type')||'soft';
 $('rainVolume').value=localStorage.getItem('poyo-rain-vol')||'0.30';
 $('rainVolLabel').textContent=`${Math.round(Number($('rainVolume').value)*100)}%`;
 $('rainType').onchange=updateRainParams;
 $('rainVolume').oninput=updateRainParams;
-
-/* Music Playlist with Shuffle & Repeat */
-let playlist=[], currentIdx=-1, audioUrl=null, midiPlaying=false, midiTimer=null;
-let shuffleMode=false, repeatMode=0; // 0:off, 1:all, 2:one
-const audio=$('audio');
-const DB_NAME='poyo-music-db', STORE='tracks';
-
-function openDB(){
- return new Promise((res,rej)=>{
-  const req=indexedDB.open(DB_NAME,1);
-  req.onupgradeneeded=()=>req.result.createObjectStore(STORE,{keyPath:'id'});
-  req.onsuccess=()=>res(req.result);
-  req.onerror=()=>rej(req.error);
- });
-}
-async function dbSaveTrack(track){
- const db=await openDB();
- return new Promise((res,rej)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).put(track);tx.oncomplete=res;tx.onerror=()=>rej(tx.error)});
-}
-async function dbDeleteTrack(id){
- const db=await openDB();
- return new Promise((res,rej)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).delete(id);tx.oncomplete=res;tx.onerror=()=>rej(tx.error)});
-}
-async function dbGetAll(){
- const db=await openDB();
- return new Promise((res,rej)=>{const tx=db.transaction(STORE,'readonly');const req=tx.objectStore(STORE).getAll();req.onsuccess=()=>res(req.result||[]);req.onerror=()=>rej(req.error)});
-}
-
-function stopMidi(){
- midiPlaying=false;
- if(midiTimer){clearTimeout(midiTimer);midiTimer=null}
-}
-
-// ピロピロ音（MIDI簡易再生）を改善
-async function playSimpleMidi(arrayBuffer){
- stopMidi();audio.pause();
- try{
-  audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();
-  await audioCtx.resume();
-  const data=new Uint8Array(arrayBuffer);
-  
-  // より良いMIDIパース (非常に簡易的だが和音対応)
-  const notesSeq=[];
-  let timeOffset = 0;
-  for(let i=0;i<data.length-2;i++){
-   if((data[i]&0xF0)===0x90 && data[i+2]>0 && data[i+1]<128){
-     notesSeq.push({ note: data[i+1], vel: data[i+2], time: timeOffset });
-     timeOffset += 100; // 仮のタイミング
-   }
-  }
-  
-  if(!notesSeq.length){$('trackSub').textContent='MIDIの再生データを検出できませんでした';return}
-  midiPlaying=true;$('playBtn').textContent='Ⅱ';
-  let idx=0;
-  function step(){
-   if(!midiPlaying)return;
-   if(idx>=notesSeq.length){nextTrack();return}
-   
-   // 同時発音数を増やす (和音っぽく)
-   const notesToPlay = [];
-   let currentT = notesSeq[idx].time;
-   while(idx < notesSeq.length && notesSeq[idx].time - currentT < 50) {
-     notesToPlay.push(notesSeq[idx]);
-     idx++;
-   }
-   
-   notesToPlay.forEach(n => {
-     const freq=440*Math.pow(2,(n.note-69)/12);
-     const osc=audioCtx.createOscillator(), g=audioCtx.createGain();
-     osc.type='sine'; // ピロピロ感を減らすためにsineに
-     osc.frequency.value=freq;
-     const vol=(Number($('musicVolume').value)*0.15) * (n.vel/127);
-     g.gain.setValueAtTime(vol,audioCtx.currentTime);
-     g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+0.5); // 余韻を少し長く
-     osc.connect(g).connect(audioCtx.destination);
-     osc.start();osc.stop(audioCtx.currentTime+0.5);
-   });
-   
-   midiTimer=setTimeout(step, notesToPlay.length > 0 ? 150 : 50);
-  }
-  step();
- }catch{
-  $('trackSub').textContent='MIDIの再生に失敗しました';
- }
-}
-
-function renderPlaylist(){
- const el=$('playlistEl');
- if(!playlist.length){el.innerHTML='<li style="justify-content:center;color:var(--muted);cursor:default">まだ曲がありません</li>';return}
- el.innerHTML=playlist.map((t,i)=>`<li class="${i===currentIdx?'active':''}" data-play="${i}"><span>${i===currentIdx?'♪ ':''}${esc(t.name)}</span><button type="button" data-deltrack="${t.id}" title="削除">✕</button></li>`).join('');
-}
-function playTrack(idx){
- if(idx<0||idx>=playlist.length)return;
- stopMidi();
- 
- // スキップ時のバグ修正：前の曲を完全に停止
- audio.pause();
- audio.removeAttribute('src');
- audio.load();
- 
- currentIdx=idx;
- const t=playlist[idx];
- $('trackName').textContent=t.name;
- const isMidi=/\.midi?$/i.test(t.name)||t.type==='audio/midi'||t.type==='audio/x-midi';
- if(isMidi){
-  $('trackSub').textContent='MIDI簡易再生中';
-  t.blob.arrayBuffer().then(buf=>playSimpleMidi(buf));
- }else{
-  if(audioUrl)URL.revokeObjectURL(audioUrl);
-  audioUrl=URL.createObjectURL(t.blob);
-  audio.src=audioUrl;
-  $('trackSub').textContent=`プレイリスト (${idx+1}/${playlist.length})`;
-  audio.play().catch(e=>{
-    console.error(e);
-    alert('この音楽は再生できませんでした。');
-    $('playBtn').textContent='▶';
-  });
- }
- renderPlaylist();
-}
-function nextTrack(){
- if(!playlist.length)return;
- if(repeatMode===2){playTrack(currentIdx);return;} // repeat 1
- if(shuffleMode){
-  let n=Math.floor(Math.random()*playlist.length);
-  if(n===currentIdx && playlist.length>1) n=(n+1)%playlist.length;
-  playTrack(n);
-  return;
- }
- if(repeatMode===0 && currentIdx===playlist.length-1){
-  stopMidi();audio.pause();$('playBtn').textContent='▶'; // end of list
-  return;
- }
- playTrack((currentIdx+1)%playlist.length);
-}
-function prevTrack(){
-  if(!playlist.length)return;
-  // 再生時間が3秒以上なら曲の頭出し
-  if(!midiPlaying && audio.currentTime > 3) {
-    audio.currentTime = 0;
-    return;
-  }
-  playTrack((currentIdx-1+playlist.length)%playlist.length);
-}
-
-$('shuffleBtn').onclick=()=>{
- shuffleMode=!shuffleMode;
- $('shuffleBtn').classList.toggle('active-mode',shuffleMode);
-};
-
-// リピート機能追加 (0:off, 1:all, 2:one)
-$('repeatBtn').onclick=()=>{
- repeatMode=(repeatMode+1)%3;
- const b=$('repeatBtn');
- if(repeatMode===0) { b.textContent='🔁'; b.title="リピート (オフ)"; b.classList.remove('active-mode'); }
- else if(repeatMode===1) { b.textContent='🔁'; b.title="リピート (全曲)"; b.classList.add('active-mode'); }
- else { b.textContent='🔂'; b.title="リピート (1曲)"; b.classList.add('active-mode'); }
-};
-
-audio.onplay=()=>$('playBtn').textContent='Ⅱ';
-audio.onpause=()=>{if(!midiPlaying)$('playBtn').textContent='▶'};
-audio.onended=nextTrack;
-$('musicFile').onchange=async e=>{
- const files=Array.from(e.target.files||[]);
- if(!files.length)return;
- for(const f of files){
-  const item={id:crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random()),name:f.name,type:f.type,blob:f};
-  playlist.push(item);
-  try{await dbSaveTrack(item)}catch{}
- }
- renderPlaylist();
- if(currentIdx===-1)playTrack(0);
- mascotSay(`${files.length}曲プレイリストに追加したよ！`);poyoHappy();
- e.target.value='';
-};
-$('playlistEl').addEventListener('click',async e=>{
- const del=e.target.closest('[data-deltrack]');
- if(del){
-  e.stopPropagation();
-  const id=del.dataset.deltrack;
-  const idx=playlist.findIndex(x=>x.id===id);
-  if(idx>-1){
-   playlist.splice(idx,1);
-   try{await dbDeleteTrack(id)}catch{}
-   if(idx===currentIdx){stopMidi();audio.pause();currentIdx=-1;$('trackName').textContent='好きなBGMを流そう';$('trackSub').textContent='MP3・WAV・MIDI などに対応'}
-   else if(idx<currentIdx)currentIdx--;
-   renderPlaylist();
-  }
-  return;
- }
- const li=e.target.closest('[data-play]');
- if(li)playTrack(Number(li.dataset.play));
-});
-$('playBtn').onclick=()=>{
- if(!playlist.length){alert('先に音楽ファイルを追加してね');return}
- if(currentIdx===-1){playTrack(0);return}
- if(midiPlaying){stopMidi();$('playBtn').textContent='▶';return}
- if(/\.midi?$/i.test(playlist[currentIdx].name)){playTrack(currentIdx);return}
- if(audio.paused)audio.play().catch(e=>{alert('再生エラーが発生しました。');});else audio.pause();
-};
-$('stopBtn').onclick=()=>{stopMidi();audio.pause();audio.currentTime=0;$('playBtn').textContent='▶'};
-$('nextBtn').onclick=nextTrack;$('prevBtn').onclick=prevTrack;
-$('musicVolume').oninput=e=>{const v=Number(e.target.value);audio.volume=v;$('musicVolLabel').textContent=`${Math.round(v*100)}%`};
-audio.volume=.55;
-dbGetAll().then(list=>{playlist=list;renderPlaylist()}).catch(()=>renderPlaylist());
 
 /* --- Drawing pad with Layers & New Tools --- */
 const bgCanvas = $('bgCanvas');
@@ -1850,6 +1686,192 @@ render();
 restoreDraft();
 updateMenuProfileUI();
 
+
+/* --- Poyo Road Mini Game --- */
+const gameCanvas = $('gameCanvas');
+const gCtx = gameCanvas ? gameCanvas.getContext('2d') : null;
+let gameLoopId = null;
+let poyoRoadActive = false;
+
+const CELL = 30;
+const COLS = 10;
+const ROWS = 14; 
+let gameScore = 0;
+let lastRewardScore = 0;
+let pX = 4, pY = 10; 
+let lanes = []; 
+let isGameOver = false;
+
+function initGame() {
+  gameScore = 0; lastRewardScore = 0; pX = 4; pY = 10; lanes = []; isGameOver = false;
+  if($('gameScore')) $('gameScore').textContent = '0';
+  if($('gameOverText')) $('gameOverText').style.display = 'none';
+  
+  for(let i=0; i<ROWS+4; i++) addLane(ROWS - 1 - i);
+}
+
+function addLane(yIndex) {
+  const types = ['grass', 'grass', 'road', 'road', 'road', 'water', 'water'];
+  const type = (yIndex > 8) ? 'grass' : types[Math.floor(Math.random() * types.length)];
+  
+  let speed = (Math.random() * 0.04 + 0.02) * (gameScore/40 + 1); // 加速
+  let direction = Math.random() > 0.5 ? 1 : -1;
+  let entities = [];
+  
+  if (type === 'road') {
+    let numCars = Math.floor(Math.random() * 2) + 1;
+    for(let i=0; i<numCars; i++) entities.push({ x: i * 5 + Math.random() * 2, w: 1.5 });
+  } else if (type === 'water') {
+    let numLogs = Math.floor(Math.random() * 2) + 2;
+    for(let i=0; i<numLogs; i++) entities.push({ x: i * 4 + Math.random() * 2, w: 2.5 });
+  }
+  lanes.push({ type, y: yIndex, entities, speed, direction });
+}
+
+function updateGame() {
+  if (isGameOver) return;
+  lanes.forEach(lane => {
+    if (lane.type === 'road' || lane.type === 'water') {
+      lane.entities.forEach(ent => {
+        ent.x += lane.speed * lane.direction;
+        if (lane.direction === 1 && ent.x > COLS) ent.x = -ent.w;
+        if (lane.direction === -1 && ent.x < -ent.w) ent.x = COLS;
+      });
+    }
+  });
+  
+  const currentLane = lanes.find(l => l.y === pY);
+  if (currentLane) {
+    if (currentLane.type === 'road') {
+      let hit = currentLane.entities.some(e => pX >= e.x - 0.7 && pX <= e.x + e.w - 0.3);
+      if (hit) triggerGameOver();
+    } else if (currentLane.type === 'water') {
+      let onLog = currentLane.entities.find(e => pX >= e.x - 0.5 && pX <= e.x + e.w - 0.5);
+      if (onLog) {
+        pX += currentLane.speed * currentLane.direction;
+        if (pX < 0 || pX > COLS - 1) triggerGameOver();
+      } else {
+        triggerGameOver(); // 溺れる
+      }
+    }
+  }
+}
+
+function triggerGameOver() {
+  isGameOver = true;
+  if($('gameOverText')) $('gameOverText').style.display = 'block';
+  mascotSay(`ゲームオーバー！ ${gameScore}m 進んだね。がんばった！`);
+}
+
+function drawGame() {
+  if(!gCtx) return;
+  gCtx.clearRect(0, 0, gameCanvas.width, gameCanvas.height);
+  let camY = pY - 9; // カメラのオフセット
+  
+  lanes.forEach(lane => {
+    let drawY = (lane.y - camY) * CELL;
+    if(drawY < -CELL || drawY > gameCanvas.height) return;
+    
+    gCtx.fillStyle = lane.type === 'grass' ? '#a5d6a7' : lane.type === 'water' ? '#81d4fa' : '#90a4ae';
+    gCtx.fillRect(0, drawY, gameCanvas.width, CELL);
+    
+    lane.entities.forEach(ent => {
+      let drawX = ent.x * CELL;
+      if (lane.type === 'road') {
+        gCtx.fillStyle = '#ef5350'; 
+        gCtx.fillRect(drawX, drawY + 4, ent.w * CELL, CELL - 8);
+      } else if (lane.type === 'water') {
+        gCtx.fillStyle = '#8d6e63'; 
+        gCtx.fillRect(drawX, drawY + 2, ent.w * CELL, CELL - 4);
+      }
+    });
+  });
+  
+  // Draw Poyo
+  let pdx = pX * CELL + CELL/2;
+  let pdy = (pY - camY) * CELL + CELL/2;
+  
+  gCtx.beginPath();
+  gCtx.arc(pdx, pdy, CELL/2 - 2, 0, Math.PI*2);
+  gCtx.fillStyle = '#ffffff';
+  gCtx.fill();
+  gCtx.strokeStyle = '#8fc7d9';
+  gCtx.lineWidth = 2;
+  gCtx.stroke();
+  
+  gCtx.fillStyle = '#344957';
+  gCtx.beginPath(); gCtx.arc(pdx - 4, pdy - 2, 2, 0, Math.PI*2); gCtx.fill();
+  gCtx.beginPath(); gCtx.arc(pdx + 4, pdy - 2, 2, 0, Math.PI*2); gCtx.fill();
+  gCtx.fillStyle = '#ff9eb3';
+  gCtx.beginPath(); gCtx.arc(pdx - 7, pdy + 2, 2, 0, Math.PI*2); gCtx.fill();
+  gCtx.beginPath(); gCtx.arc(pdx + 7, pdy + 2, 2, 0, Math.PI*2); gCtx.fill();
+}
+
+function loopGame() {
+  if (!poyoRoadActive) return;
+  updateGame();
+  drawGame();
+  gameLoopId = requestAnimationFrame(loopGame);
+}
+
+function movePoyo(dx, dy) {
+  if(isGameOver) { initGame(); return; }
+  
+  let nextX = pX + dx;
+  if(nextX >= 0 && nextX < COLS) pX = nextX;
+  pY += dy;
+  
+  if (dy < 0) {
+    let currentMaxScore = 10 - pY; 
+    if (currentMaxScore > gameScore) {
+      gameScore = currentMaxScore;
+      if($('gameScore')) $('gameScore').textContent = gameScore;
+      
+      if (lanes.findIndex(l => l.y === pY - 10) === -1) {
+        addLane(pY - 10);
+      }
+      
+      // REWARD
+      if (gameScore - lastRewardScore >= 100) {
+        lastRewardScore = Math.floor(gameScore / 100) * 100;
+        coins += 10;
+        saveEconomy();
+        addPoyoLove(1); 
+        mascotSay(`すごい！${lastRewardScore}m 到達！ 10コインプレゼント🪙`);
+        poyoHappy();
+      }
+    }
+  }
+}
+
+window.addEventListener('keydown', e => {
+  if (!poyoRoadActive) return;
+  if (['ArrowUp','w','W'].includes(e.key)) { e.preventDefault(); movePoyo(0, -1); }
+  if (['ArrowDown','s','S'].includes(e.key)) { e.preventDefault(); movePoyo(0, 1); }
+  if (['ArrowLeft','a','A'].includes(e.key)) movePoyo(-1, 0);
+  if (['ArrowRight','d','D'].includes(e.key)) movePoyo(1, 0);
+});
+
+if($('btnUp')) $('btnUp').onclick = () => movePoyo(0, -1);
+if($('btnDown')) $('btnDown').onclick = () => movePoyo(0, 1);
+if($('btnLeft')) $('btnLeft').onclick = () => movePoyo(-1, 0);
+if($('btnRight')) $('btnRight').onclick = () => movePoyo(1, 0);
+if(gameCanvas) gameCanvas.addEventListener('click', () => { if(isGameOver) initGame(); });
+
+if($('menuMiniGame')) $('menuMiniGame').onclick = () => {
+  closeModal('menuModal');
+  showModal('gameModal');
+  poyoRoadActive = true;
+  initGame();
+  loopGame();
+  mascotSay('ぽよロードスタート！100m進むごとに10コインもらえるよ🪙');
+};
+if($('closeGameBtn')) $('closeGameBtn').onclick = () => {
+  poyoRoadActive = false;
+  closeModal('gameModal');
+  cancelAnimationFrame(gameLoopId);
+};
+
 /* --- Friends & Chat: Poppy GPT Integration --- */
 const FRIENDS_KEY = 'poyo-friends-v2';
 const CHAT_KEY = 'poyo-chats-v2';
@@ -1956,7 +1978,7 @@ function getPoppyResponse(text) {
 
   if(t.includes('おはよう') || t.includes('こんにちは') || t.includes('こんばんは') || t.includes('やっほ')) return timeG;
   if(t.includes('ありがとう') || t.includes('さんきゅ')) return 'どういたしましてポピ！いつでも頼ってねポピ✨';
-  if(t.includes('使い方') || t.includes('教えて') || t.includes('できること')) return '私はポッピーGPTポピ！ノートを書いたり、音楽を流したり、ぽよの着せ替えをしてリラックスしてねポピ。';
+  if(t.includes('使い方') || t.includes('教えて') || t.includes('できること')) return '私はポッピーGPTポピ！ノートを書いたり、お絵描きやぽよの着せ替えをしてリラックスしてねポピ。';
   if(t.includes('疲れた') || t.includes('つかれた') || t.includes('しんどい')) return 'お疲れ様ポピ...あたたかいお茶でも飲んでゆっくり休んでねポピ☕ ぽよと一緒にいるポピ！';
   if(t.includes('かわいい') || t.includes('可愛い') || t.includes('すき') || t.includes('好き')) return 'えへへ、照れるポピ...ありがとうポピ！🤖✨ ずっと一緒にいるポピよ！';
   if(t.includes('ぽよ')) return 'ぽよはとっても可愛いポピね！いっぱいご飯をあげると喜ぶポピ。';
@@ -2117,7 +2139,7 @@ window.startRainSound = async function(){
   rainOn=true;
   mascotSay('この音、落ち着くね〜');poyoHappy();
  }catch(e){
-  $('rainSoundToggle').checked=$('rainSoundToggle2').checked=false;
+  if($('rainSoundToggle')) $('rainSoundToggle').checked=false; $('rainSoundToggle2').checked=false;
  }
 }
 
