@@ -56,7 +56,7 @@ body.dark .note[data-color="green"]{background:linear-gradient(135deg,rgba(51,10
 body.dark .note[data-color="yellow"]{background:linear-gradient(135deg,rgba(102,94,51,.6),var(--panel))}
 .notehead{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:10px}.tag{font-size:10px;color:#548da1;background:var(--accent2);border-radius:99px;padding:4px 9px}.note time{font-size:9px;color:var(--muted)}.note h4{font-size:15px;margin:0 0 7px;overflow-wrap:anywhere}.note p{font-size:12px;line-height:1.75;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;margin:0;cursor:pointer}.notefoot{display:flex;gap:6px;margin-top:auto;padding-top:13px;flex-wrap:wrap}.notefoot button{border:1px solid var(--line);background:var(--panel2);color:var(--muted);padding:6px 9px;border-radius:9px;font-size:10px;cursor:pointer}.notefoot button.pin-active{background:var(--accent2);color:var(--ink);border-color:var(--accent)}
 .empty{grid-column:1/-1;border:1px dashed var(--line);border-radius:18px;text-align:center;padding:44px 15px;color:var(--muted);font-size:12px}.empty b{display:block;color:var(--ink);margin-bottom:6px;font-size:14px}
-.bottomgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.player{display:flex;align-items:center;gap:12px}.album{width:54px;height:54px;border-radius:16px;background:linear-gradient(145deg,#d4eef3,#a6cfdd);display:grid;place-items:center;color:#fff;font-size:22px;flex:none}.playerinfo{min-width:0;flex:1}.playerinfo b{font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.playerinfo small{font-size:10px;color:var(--muted)}.playercontrols{display:flex;gap:5px}.playercontrols button{border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:10px;padding:7px 9px;cursor:pointer;font-size:12px}.playercontrols button.active-mode{background:var(--accent2);border-color:var(--accent)}.range{width:100%;accent-color:#83bfd1}
+.bottomgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.player{display:flex;align-items:center;gap:12px}.album{width:54px;height:54px;border-radius:16px;background:linear-gradient(145deg,#d4eef3,#a6cfdd);display:grid;place-items:center;color:#fff;font-size:22px;flex:none}.playerinfo{min-width:0;flex:1}.playerinfo b{font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.playerinfo small{font-size:10px;color:var(--muted)}.playercontrols{display:flex;gap:5px}.playercontrols button{border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:10px;padding:7px 9px;cursor:pointer;font-size:12px;display:flex;align-items:center;justify-content:center;}.playercontrols button.active-mode{background:var(--accent2);border-color:var(--accent)}.range{width:100%;accent-color:#83bfd1}
 .playlist{margin:10px 0 0;padding:0;list-style:none;max-height:155px;overflow-y:auto;display:grid;gap:6px}
 .playlist li{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);font-size:11px;cursor:pointer}
 .playlist li.active{border-color:var(--accent);background:var(--accent2);font-weight:700}
@@ -64,7 +64,7 @@ body.dark .note[data-color="yellow"]{background:linear-gradient(135deg,rgba(102,
 .playlist li button{border:0;background:transparent;color:var(--muted);cursor:pointer;font-size:12px;padding:2px 5px}
 .settingslist{display:grid;gap:10px}.setting{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12px}.setting small{display:block;color:var(--muted);font-size:10px;margin-top:3px}
 .switch{position:relative;width:43px;height:24px;flex:none}.switch input{opacity:0;width:0;height:0}.slider{position:absolute;inset:0;background:#b9cbd1;border-radius:99px;cursor:pointer;transition:.2s}.slider:before{content:"";position:absolute;width:18px;height:18px;left:3px;top:3px;background:white;border-radius:50%;transition:.2s}.switch input:checked+.slider{background:#83bfd1}.switch input:checked+.slider:before{transform:translateX(19px)}
-.modal{position:fixed;inset:0;background:#172b3580;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.modal.show{display:flex}.modalbox{width:min(580px,100%);max-height:90vh;overflow:auto;background:var(--panel2);color:var(--ink);border-radius:22px;padding:22px;box-shadow:var(--shadow)}.modalbox h3{margin:0 0 8px}.modalbox p{font-size:12px;color:var(--muted);line-height:1.6}.modalactions{display:flex;justify-content:flex-end;gap:8px;margin-top:15px;flex-wrap:wrap}
+.modal{position:fixed;inset:0;background:#172b3580;display:none;align-items:center;justify-content:center;padding:18px;z-index:20;backdrop-filter: blur(4px);}.modal.show{display:flex}.modalbox{width:min(580px,100%);max-height:90vh;overflow:auto;background:var(--panel2);color:var(--ink);border-radius:22px;padding:22px;box-shadow:var(--shadow)}.modalbox h3{margin:0 0 8px}.modalbox p{font-size:12px;color:var(--muted);line-height:1.6}.modalactions{display:flex;justify-content:flex-end;gap:8px;margin-top:15px;flex-wrap:wrap}
 .detailbody{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.85;font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px;max-height:55vh;overflow-y:auto}
 .shopgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:12px}
 .shopitem{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:10px;text-align:center;display:flex;flex-direction:column;gap:6px;transition:border-color .2s;cursor:pointer}
@@ -89,7 +89,8 @@ body.dark .note[data-color="yellow"]{background:linear-gradient(135deg,rgba(102,
 .color-btn[data-c="blue"]{background:#eef6fc}
 .color-btn[data-c="green"]{background:#eefcee}
 .color-btn[data-c="yellow"]{background:#fcfbed}
-#drawCanvas{width:100%;height:260px;border:1px solid var(--line);border-radius:14px;background:#fff;touch-action:none;display:block}.drawtools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}.drawtools input[type=color]{width:36px;height:34px;border:0;background:transparent}.drawtools input[type=range]{width:100px}
+/* Remove old drawCanvas style */
+.drawtools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}.drawtools input[type=color]{width:36px;height:34px;border:0;background:transparent}.drawtools input[type=range]{width:100px}
 footer{text-align:center;color:var(--muted);font-size:9px;letter-spacing:.13em;margin:28px 0 0}
 /* Loading screen */
 #loading{position:fixed;inset:0;z-index:50;background:#dceef2;display:flex;align-items:center;justify-content:center;transition:opacity .5s,visibility .5s;animation:forceHide .5s 2s forwards}#loading.hide{opacity:0;visibility:hidden;pointer-events:auto}@keyframes forceHide{to{opacity:0;visibility:hidden;pointer-events:auto}}.loadbox{width:min(440px,86vw);background:#fff;border:1px solid #aabdc3;padding:24px 25px 22px;box-shadow:0 15px 40px #456b7730;color:#40535a}.loadtitle{font-size:18px;margin-bottom:18px}.loadbar{height:17px;border:1px solid #b6c6ca;background:#f4f7f8;padding:2px;display:flex;gap:2px}.loadbar span{background:#8eb9c5;flex:1;animation:fill .9s ease both}.loadbar span:nth-child(n+9){animation-delay:.12s}.loadcaption{text-align:right;font-size:10px;color:#78919a;margin-top:10px}@keyframes fill{from{opacity:.1}to{opacity:1}}
@@ -152,14 +153,44 @@ textarea { min-height: 180px !important; }
 a { text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-
-.draw-tool-btn.active {
-  background: var(--accent) !important;
-  border-color: var(--ink) !important;
-  transform: scale(1.1);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+/* 音楽プレイヤー用UIスタイル */
+.playercontrols button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 16px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  cursor: pointer;
+  transition: .2s;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
 }
-
+.playercontrols button:hover {
+  background: var(--accent2);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.playercontrols button#playBtn {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  width: 44px;
+  height: 44px;
+  font-size: 18px;
+}
+.playercontrols button#playBtn:hover {
+  background: #5e9fb8;
+}
+.playercontrols button.active-mode {
+  background: var(--accent2);
+  border-color: var(--accent);
+  color: var(--accent);
+}
 
 /* レイヤー、お絵かき新機能、フレンド機能などの追加スタイル */
 .draw-tool-btn.active {
@@ -199,8 +230,9 @@ a:hover { text-decoration: underline; }
 }
 #drawCanvasContainer {
   position: relative;
-  height: 45vh;
-  margin-top: 10px;
+  height: 100%;
+  width: 100%;
+  flex: 1;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: inset 0 2px 8px rgba(0,0,0,0.05);
@@ -212,6 +244,7 @@ a:hover { text-decoration: underline; }
   width: 100%;
   height: 100%;
   pointer-events: none; /* 上層のキャンバスへのイベントを通過させる */
+  touch-action: none;
 }
 .draw-canvas-layer.active-layer {
   pointer-events: auto; /* アクティブなレイヤーだけ操作可能 */
@@ -254,6 +287,55 @@ a:hover { text-decoration: underline; }
   background: var(--coinbg); border: 1px solid rgba(230,162,60,0.4); color: var(--coin);
 }
 .gift-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* プロフィール設定用 */
+.profile-icon-picker {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.profile-icon-btn {
+  font-size: 24px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  background: var(--panel);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.profile-icon-btn.active {
+  border-color: var(--accent);
+  background: var(--accent2);
+}
+
+/* お絵描きフルスクリーン用 */
+#drawModal .modalbox {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 100vh !important;
+  max-height: 100vh !important;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+#drawModal .draw-content-wrapper {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+  min-height: 0; /* for flex shrinking */
+  margin-top: 10px;
+}
+#drawModal .draw-main-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
 
 </style>
 </head>
@@ -304,7 +386,7 @@ a:hover { text-decoration: underline; }
    <div class="form-actions"><button class="btn primary" type="submit" id="saveNote">＋ 保存する</button><button class="btn" type="button" id="cancelEdit" hidden>キャンセル</button></div>
    <div id="draftHint" class="hint" style="color:var(--accent);display:none;margin-top:4px">下書きを復元しました</div>
   </form>
-  <div class="tools"><button class="btn" id="drawOpen">✎ お絵かき</button><button class="btn" id="trashOpen">🗑 ゴミ箱</button><button class="btn" id="exportBtn">↓ 書き出し</button><button class="btn" id="importBtn">↑ 読み込み</button><input id="importFile" type="file" accept="application/json" hidden></div>
+  <div class="tools"><button class="btn" id="trashOpen">🗑 ゴミ箱</button><button class="btn" id="exportBtn">↓ 書き出し</button><button class="btn" id="importBtn">↑ 読み込み</button><input id="importFile" type="file" accept="application/json" hidden></div>
   <div class="hint">メモ・プレイリスト・コイン・衣装はこのブラウザに自動保存されるよ。入力中の文章は自動で下書き保存されます。</div>
  </section>
  <section class="maincol">
@@ -321,8 +403,11 @@ a:hover { text-decoration: underline; }
    <div class="playerinfo"><b id="trackName">好きなBGMを流そう</b><small id="trackSub">MP3・WAV・MIDI などに対応</small></div>
    <div class="playercontrols">
     <button id="shuffleBtn" title="シャッフル">🔀</button>
-    <button id="repeatBtn" title="リピート (全曲/1曲/オフ)">🔁</button>
-    <button id="prevBtn" title="前の曲">⏮</button><button id="playBtn" title="再生/一時停止">▶</button><button id="nextBtn" title="次の曲">⏭</button><button id="stopBtn" title="停止">■</button>
+    <button id="repeatBtn" title="リピート (オフ)">🔁</button>
+    <button id="prevBtn" title="前の曲">⏮</button>
+    <button id="playBtn" title="再生/一時停止">▶</button>
+    <button id="nextBtn" title="次の曲">⏭</button>
+    <button id="stopBtn" title="停止">■</button>
    </div>
   </div>
   <div class="field" style="margin-top:20px">
@@ -382,6 +467,8 @@ a:hover { text-decoration: underline; }
  <defs id="poyoDefs">
    <!-- body -->
    <path id="poyoBody" d="M24 72 C14 72 10 62 16 54 C14 42 25 32 38 34 C44 22 62 22 68 34 C81 33 89 44 85 56 C91 64 85 72 75 72 Z" fill="#ffffff" stroke="#8fc7d9" stroke-width="3.2" stroke-linejoin="round"/>
+   <!-- body (gold) -->
+   <path id="poyoBodyGold" d="M24 72 C14 72 10 62 16 54 C14 42 25 32 38 34 C44 22 62 22 68 34 C81 33 89 44 85 56 C91 64 85 72 75 72 Z" fill="#fff5cc" stroke="#d4a017" stroke-width="3.2" stroke-linejoin="round"/>
    <!-- blush -->
    <ellipse id="poyoBlush1" class="blush" cx="34" cy="58" rx="5.5" ry="3.2" fill="#ff9eb3"/>
    <ellipse id="poyoBlush2" class="blush" cx="66" cy="58" rx="5.5" ry="3.2" fill="#ff9eb3"/>
@@ -412,7 +499,7 @@ a:hover { text-decoration: underline; }
 </div>
  <button id="mascotBtn" type="button" title="ぽよ（タップでお喋り）" aria-label="ぽよに話しかける">
   <svg id="mascotSvg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-   <use href="#poyoBody"/>
+   <use href="#poyoBody" id="poyoBodyUse"/>
    <g id="accLayer"></g>
    <use href="#poyoBlush1"/><use href="#poyoBlush2"/>
    <use href="#poyoEye1"/><use href="#poyoEye2"/>
@@ -457,7 +544,7 @@ a:hover { text-decoration: underline; }
   
   <div class="shoppreview-wrap">
    <svg id="shopPoyoSvg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-    <use href="#poyoBody"/>
+    <use href="#poyoBody" id="previewPoyoBodyUse"/>
     <g id="previewAccLayer"></g>
     <use href="#poyoEye1"/><use href="#poyoEye2"/>
     <use href="#poyoMouth"/>
@@ -478,9 +565,9 @@ a:hover { text-decoration: underline; }
 
 <!-- フレンド＆チャットモーダル -->
 <div class="modal" id="friendsModal">
- <div class="modalbox" style="width: min(600px, 95vw); height: 85vh; display:flex; flex-direction:column;">
-  <h3>👥 フレンド＆チャット (Demo)</h3>
-  <p>毎日1回、フレンドに無料ギフト（5コイン）を送れます。チャットでお話ししよう！</p>
+ <div class="modalbox" style="width: min(700px, 95vw); height: 85vh; display:flex; flex-direction:column;">
+  <h3>👥 フレンド＆チャット</h3>
+  <p>ポッピーGPTとお話ししたり、フレンドを検索して追加できるよ。</p>
   
   <div style="display:flex; gap:15px; flex:1; min-height:0; flex-wrap:wrap; margin-top:10px;">
    <!-- フレンドリスト -->
@@ -489,18 +576,22 @@ a:hover { text-decoration: underline; }
     <div class="friend-list" id="friendListContainer">
      <!-- JSで生成 -->
     </div>
-    <div style="margin-top:auto; padding-top:10px;">
-     <input type="text" class="input" id="addFriendInput" placeholder="フレンドIDを入力" style="font-size:13px !important; padding:8px !important; margin-bottom:4px;">
-     <button class="btn" id="addFriendBtn" style="width:100%; font-size:13px !important; padding:8px !important;">フレンド追加</button>
+    <div style="margin-top:auto; padding-top:10px; border-top: 1px solid var(--line);">
+     <div style="font-size:12px; font-weight:bold; margin-bottom:4px;">🔍 フレンド検索</div>
+     <input type="text" class="input" id="searchFriendInput" placeholder="名前で検索..." style="font-size:13px !important; padding:8px !important; margin-bottom:4px;">
+     <button class="btn" id="searchFriendBtn" style="width:100%; font-size:13px !important; padding:8px !important;">検索</button>
+     <div id="searchFriendResult" style="font-size:12px; margin-top:4px; color:var(--accent);"></div>
     </div>
    </div>
    
    <!-- チャットエリア -->
    <div class="chat-window" style="flex: 2; min-width: 250px; height:100%;">
-    <div style="padding:10px; border-bottom:1px solid var(--line); font-weight:bold; background:var(--accent2); border-radius:12px 12px 0 0;" id="chatTargetName">相手を選んでね</div>
+    <div style="padding:10px; border-bottom:1px solid var(--line); font-weight:bold; background:var(--accent2); border-radius:12px 12px 0 0; display:flex; align-items:center; gap:8px;" id="chatTargetHeader">
+      <span id="chatTargetIcon">💬</span>
+      <span id="chatTargetName">相手を選んでね</span>
+    </div>
     <div class="chat-messages" id="chatMessages">
-     <!-- メッセージ -->
-     <div style="text-align:center; color:var(--muted); margin-top:50px; font-size:12px;">左からチャットするフレンドを選んでください。</div>
+     <div style="text-align:center; color:var(--muted); margin-top:50px; font-size:12px;">左からチャットする相手を選んでください。</div>
     </div>
     <div class="chat-input-area" style="opacity:0.5; pointer-events:auto;" id="chatInputArea">
      <input type="text" class="input" id="chatInput" placeholder="メッセージを入力..." style="font-size:14px !important; padding:10px !important;">
@@ -515,6 +606,37 @@ a:hover { text-decoration: underline; }
  </div>
 </div>
 
+<!-- プロフィール設定モーダル -->
+<div class="modal" id="profileModal">
+  <div class="modalbox" style="width: min(400px, 95vw);">
+   <h3>👤 プロフィール設定</h3>
+   <div class="field">
+    <label>ユーザー名</label>
+    <input type="text" class="input" id="profileNameInput" placeholder="名前を入力">
+   </div>
+   <div class="field" style="margin-top:10px;">
+    <label>自己紹介</label>
+    <textarea class="input" id="profileBioInput" style="min-height: 80px;" placeholder="よろしくね！"></textarea>
+   </div>
+   <div class="field" style="margin-top:10px;">
+    <label>アイコンを選ぶ</label>
+    <div class="profile-icon-picker" id="profileIconPicker">
+      <div class="profile-icon-btn active" data-icon="😀">😀</div>
+      <div class="profile-icon-btn" data-icon="🐱">🐱</div>
+      <div class="profile-icon-btn" data-icon="🐶">🐶</div>
+      <div class="profile-icon-btn" data-icon="🌟">🌟</div>
+      <div class="profile-icon-btn" data-icon="🌸">🌸</div>
+      <div class="profile-icon-btn" data-icon="🍎">🍎</div>
+      <div class="profile-icon-btn" data-icon="🎮">🎮</div>
+      <div class="profile-icon-btn" data-icon="🎵">🎵</div>
+    </div>
+   </div>
+   <div class="modalactions" style="margin-top:20px;">
+    <button class="btn primary" id="saveProfileBtn">保存する</button>
+    <button class="btn" data-close="profileModal">閉じる</button>
+   </div>
+  </div>
+</div>
 
 <!-- メニューモーダル -->
 <div class="modal" id="menuModal">
@@ -523,7 +645,19 @@ a:hover { text-decoration: underline; }
    <h3 style="margin:0;">☰ メニュー</h3>
    <div class="coinbadge" style="cursor:default; padding:6px 12px; margin:0; font-size:12px;" title="現在のコイン">🪙 <span id="coinCountMenu">0</span></div>
   </div>
+  
+  <!-- プロフィールサマリー -->
+  <div style="display:flex; align-items:center; gap:12px; padding:12px; background:var(--panel2); border:1px solid var(--line); border-radius:12px; margin-bottom:16px;">
+    <div id="menuProfileIcon" style="font-size:32px;">😀</div>
+    <div style="flex:1;">
+      <div id="menuProfileName" style="font-weight:bold; font-size:16px;">名無しさん</div>
+      <div id="menuProfileBio" style="font-size:11px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">自己紹介が未設定です</div>
+    </div>
+    <button class="btn" id="menuProfileEdit" style="font-size:11px; padding:6px 10px;">編集</button>
+  </div>
+
   <div style="display:flex; flex-direction:column; gap:12px;">
+   <button class="btn" id="menuDraw" style="justify-content:flex-start; font-size:16px; padding:16px; border-color:var(--accent);">✎ フルスクリーンお絵描き</button>
    <button class="btn" id="menuFriends" style="justify-content:flex-start; font-size:16px; padding:16px;">👥 フレンド＆チャット</button>
    <button class="btn" id="menuShop" style="justify-content:flex-start; font-size:16px; padding:16px;">👗 ぽよの衣装ショップ</button>
    <button class="btn" id="menuSettings" style="justify-content:flex-start; font-size:16px; padding:16px;">⚙ アプリ設定・カスタマイズ</button>
@@ -567,16 +701,17 @@ a:hover { text-decoration: underline; }
 </div></div>
 
 <div class="modal" id="drawModal">
- <div class="modalbox" style="width: min(900px, 98vw); max-height: 95vh;">
-  <h3>お絵かきノート</h3>
-  <p>指やマウスで自由に描けるよ。レイヤー機能で重ね描きも可能です。</p>
+ <div class="modalbox">
+  <div style="display:flex; justify-content:space-between; align-items:center;">
+    <h3 style="margin:0;">✎ お絵かきキャンバス</h3>
+    <button class="btn" data-close="drawModal" style="padding:4px 8px;">✕</button>
+  </div>
   
-  <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:10px;">
+  <div class="draw-content-wrapper">
    <!-- 左側：ツールとキャンバス -->
-   <div style="flex: 1; min-width:300px;">
+   <div class="draw-main-area">
     <div class="drawtools" style="background: var(--panel2); padding: 10px; border-radius: 12px; border: 1px solid var(--line); justify-content: space-between;">
-     <button class="btn" id="coopDrawBtn" style="font-size:12px; padding:6px 12px; margin-bottom:12px; width:100%; border-color:var(--accent);">👥 フレンドと一緒にお絵かき（デモ: オフ）</button>
-     <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+     <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap; width:100%;">
       <!-- ツール選択 -->
       <div style="display:flex; gap:4px; background:var(--panel); padding:4px; border-radius:8px; border:1px solid var(--line);">
        <button class="iconbtn draw-tool-btn active" title="ペン" style="width:38px;height:38px;font-size:16px;" data-tool="pen">✏️</button>
@@ -585,27 +720,33 @@ a:hover { text-decoration: underline; }
        <button class="iconbtn draw-tool-btn" title="消しゴム" style="width:38px;height:38px;font-size:16px;" data-tool="erase">🧼</button>
        <button class="iconbtn draw-tool-btn" title="バケツ(塗りつぶし)" style="width:38px;height:38px;font-size:16px;" data-tool="fill">🪣</button>
        <button class="iconbtn draw-tool-btn" title="スポイト(色を拾う)" style="width:38px;height:38px;font-size:16px;" data-tool="picker">💉</button>
+       <button class="iconbtn" id="undoBtn" title="1つ戻る(Undo)" style="width:38px;height:38px;font-size:16px;margin-left:4px;">🔙</button>
       </div>
       
-      <!-- 色と太さ -->
+      <!-- 色と太さと不透明度 -->
       <label style="display:flex; align-items:center; gap:6px; font-weight:bold;">
-       <input id="drawColor" type="color" value="#1a2730" style="width:40px; height:40px; padding:0; border:2px solid var(--line); border-radius:8px; cursor:pointer;">
+       色 <input id="drawColor" type="color" value="#1a2730" style="width:40px; height:40px; padding:0; border:2px solid var(--line); border-radius:8px; cursor:pointer;">
       </label>
-      <label style="display:flex; align-items:center; gap:6px; font-weight:bold;">
-       太さ <input id="drawSize" type="range" min="1" max="80" value="5" style="width:100px;">
-      </label>
+      <div style="display:flex; flex-direction:column; gap:4px; flex:1; min-width:150px;">
+        <label style="display:flex; align-items:center; justify-content:space-between; font-size:11px;">
+         太さ: <span id="drawSizeVal">5</span>px <input id="drawSize" type="range" min="1" max="100" value="5" style="width:100px;">
+        </label>
+        <label style="display:flex; align-items:center; justify-content:space-between; font-size:11px;">
+         濃さ: <span id="drawOpacityVal">100</span>% <input id="drawOpacity" type="range" min="1" max="100" value="100" style="width:100px;">
+        </label>
+      </div>
      </div>
     </div>
 
     <div id="drawCanvasContainer">
      <!-- 背景用白キャンバス -->
-     <canvas id="bgCanvas" class="draw-canvas-layer" width="900" height="600" style="background:#fff;"></canvas>
+     <canvas id="bgCanvas" class="draw-canvas-layer" style="background:#fff;"></canvas>
      <!-- レイヤー1 -->
-     <canvas id="layer1" class="draw-canvas-layer" width="900" height="600"></canvas>
+     <canvas id="layer1" class="draw-canvas-layer"></canvas>
      <!-- レイヤー2 (アクティブ) -->
-     <canvas id="layer2" class="draw-canvas-layer active-layer" width="900" height="600"></canvas>
+     <canvas id="layer2" class="draw-canvas-layer active-layer"></canvas>
      <!-- レイヤー3 -->
-     <canvas id="layer3" class="draw-canvas-layer" width="900" height="600"></canvas>
+     <canvas id="layer3" class="draw-canvas-layer"></canvas>
     </div>
    </div>
 
@@ -625,12 +766,8 @@ a:hover { text-decoration: underline; }
      <button class="eye-btn" title="表示/非表示">👁️</button>
     </div>
     <button class="btn" id="clearCanvas" style="border-color:var(--danger); color:var(--danger); font-size:12px !important; padding:8px !important; margin-top:auto;">🗑 選択レイヤー消去</button>
+    <button class="btn primary" id="downloadDrawing" style="font-size:12px !important; padding:8px !important; margin-top:8px;">⬇ PNG保存</button>
    </div>
-  </div>
-  
-  <div class="modalactions">
-   <button class="btn" data-close="drawModal">閉じる</button>
-   <button class="btn primary" id="downloadDrawing">⬇ PNGで統合保存</button>
   </div>
  </div>
 </div>
@@ -644,7 +781,20 @@ const saveTrash=()=>localStorage.setItem(TRASH_KEY,JSON.stringify(trash));
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const kanaRows=['あ','か','さ','た','な','は','ま','や','ら','わ'];
 
-/* Custom Lines */
+/* 文字数カウント＆コイン報酬 */
+let typedCharsForCoin = 0;
+function trackTypingForCoins() {
+  typedCharsForCoin++;
+  if(typedCharsForCoin >= 100) {
+    typedCharsForCoin = 0;
+    coins += 10;
+    saveEconomy();
+    mascotSay('100文字書いたね！10コインプレゼント！🪙');
+    poyoHappy();
+  }
+}
+
+/* Custom Lines & App description lines */
 let customLines=JSON.parse(localStorage.getItem('poyo-custom-lines')||'[]');
 $('customLinesInput').value=customLines.join(', ');
 $('saveCustomLinesBtn').onclick=()=>{
@@ -652,6 +802,16 @@ $('saveCustomLinesBtn').onclick=()=>{
  localStorage.setItem('poyo-custom-lines',JSON.stringify(customLines));
  mascotSay('セリフをおぼえたよ！');
 };
+
+const appDescriptionLines = [
+  "右上のメニューから、お絵かきや着せ替えができるよ！",
+  "音楽プレイヤーで、お気に入りの曲を流しながら作業できるんだ♪",
+  "100文字書くごとに、10コインもらえるよ🪙",
+  "ぽよの衣装ショップで、かわいい服をゲットしてね👗",
+  "ポッピーGPTとお話ししたり、フレンドを探したりできるよ！",
+  "ノートの色は、作成時にカラーパレットから選べるよ🎨",
+  "お絵かき機能はレイヤーも使える本格派だよ🖌️"
+];
 
 /* Coins, Costumes & Login Bonus */
 const COSTUMES=[
@@ -665,7 +825,10 @@ const COSTUMES=[
  {id:'witch',name:'まほうの帽子',rarity:'rare',price:50,icon:'🧙',back:'<path d="M26 30 L52 4 L72 30 Z" fill="#4b3f72"/><ellipse cx="50" cy="30" rx="28" ry="6.5" fill="#3a305c"/><path d="M36 26 L62 26" stroke="#f3c169" stroke-width="3"/>',front:''},
  {id:'halo',name:'てんしの輪',rarity:'super',price:70,icon:'😇',back:'<ellipse cx="50" cy="14" rx="18" ry="5" fill="none" stroke="#f4c542" stroke-width="3.5"/>',front:''},
  {id:'crown',name:'おうさまの冠',rarity:'super',price:100,icon:'👑',back:'<path d="M30 30 L32 12 L43 22 L50 8 L57 22 L68 12 L70 30 Z" fill="#f4c542" stroke="#d4a017" stroke-width="2" stroke-linejoin="round"/><circle cx="50" cy="24" r="2.5" fill="#e85d75"/>',front:''},
- {id:'rainbow',name:'にじの翼',rarity:'super',price:120,icon:'🌈',back:'<path d="M18 52 C2 38 2 62 18 66" fill="none" stroke="#ff8fab" stroke-width="5" stroke-linecap="round"/><path d="M82 52 C98 38 98 62 82 66" fill="none" stroke="#80d4ff" stroke-width="5" stroke-linecap="round"/><circle cx="52" cy="18" r="4" fill="#ffe066"/>',front:''}
+ {id:'rainbow',name:'にじの翼',rarity:'super',price:120,icon:'🌈',back:'<path d="M18 52 C2 38 2 62 18 66" fill="none" stroke="#ff8fab" stroke-width="5" stroke-linecap="round"/><path d="M82 52 C98 38 98 62 82 66" fill="none" stroke="#80d4ff" stroke-width="5" stroke-linecap="round"/><circle cx="52" cy="18" r="4" fill="#ffe066"/>',front:''},
+ {id:'supergold',name:'超ゴールドぽよ',rarity:'super',price:2500,icon:'✨',back:'<path d="M18 52 C2 38 2 62 18 66" fill="none" stroke="#d4a017" stroke-width="5" stroke-linecap="round"/><path d="M82 52 C98 38 98 62 82 66" fill="none" stroke="#d4a017" stroke-width="5" stroke-linecap="round"/><path d="M30 30 L32 12 L43 22 L50 8 L57 22 L68 12 L70 30 Z" fill="#f4c542" stroke="#d4a017" stroke-width="2" stroke-linejoin="round"/>',front:'', isGoldBody: true},
+ {id:'dress',name:'おめかしドレス',rarity:'rare',price:80,icon:'👗',back:'',front:'<path d="M26 68 Q50 78 74 68 L80 82 Q50 90 20 82 Z" fill="#ffb3c6"/><path d="M26 68 Q50 78 74 68" fill="none" stroke="#ff8fab" stroke-width="2"/>'},
+ {id:'knight',name:'きしのよろい',rarity:'super',price:150,icon:'🛡️',back:'<path d="M20 50 Q50 40 80 50 L75 80 Q50 90 25 80 Z" fill="#a0aab2" stroke="#707c87" stroke-width="2"/>',front:'<path d="M40 10 L60 10 L50 30 Z" fill="#c0c8d1"/>'}
 ];
 let coins=Number(localStorage.getItem('poyo-coins')||0);
 let owned=JSON.parse(localStorage.getItem('poyo-owned')||'["none"]');
@@ -673,6 +836,24 @@ let equipped=localStorage.getItem('poyo-equipped')||'none';
 let charProgress=Number(localStorage.getItem('poyo-char-prog')||0);
 let lastBodyLen=0;
 let previewId=equipped;
+
+/* プロフィールデータ */
+let profile = JSON.parse(localStorage.getItem('poyo-profile')) || {
+  name: '名無しさん',
+  bio: '',
+  icon: '😀'
+};
+
+function saveProfile() {
+  localStorage.setItem('poyo-profile', JSON.stringify(profile));
+  updateMenuProfileUI();
+}
+
+function updateMenuProfileUI() {
+  $('menuProfileIcon').textContent = profile.icon;
+  $('menuProfileName').textContent = profile.name;
+  $('menuProfileBio').textContent = profile.bio || '自己紹介が未設定です';
+}
 
 function updateCoinUI(){
  if($('coinCount')) $('coinCount').textContent=coins;
@@ -690,6 +871,12 @@ function applyCostume(){
  const c=COSTUMES.find(x=>x.id===equipped)||COSTUMES[0];
  $('accLayer').innerHTML=c.back||'';
  $('accFrontLayer').innerHTML=c.front||'';
+ 
+ if(c.isGoldBody) {
+   $('poyoBodyUse').setAttribute('href', '#poyoBodyGold');
+ } else {
+   $('poyoBodyUse').setAttribute('href', '#poyoBody');
+ }
 }
 function setPreview(id){
  previewId=id;
@@ -697,6 +884,13 @@ function setPreview(id){
  $('previewAccLayer').innerHTML=c.back||'';
  $('previewAccFrontLayer').innerHTML=c.front||'';
  $('previewName').textContent=c.name;
+ 
+ if(c.isGoldBody) {
+   $('previewPoyoBodyUse').setAttribute('href', '#poyoBodyGold');
+ } else {
+   $('previewPoyoBodyUse').setAttribute('href', '#poyoBody');
+ }
+
  const rClass=c.rarity==='super'?'r-super':c.rarity==='rare'?'r-rare':'r-common';
  const rLabel=c.rarity==='super'?'SUPER RARE':c.rarity==='rare'?'RARE':'NORMAL';
  $('previewRarity').className=`shoprarity ${rClass}`;
@@ -788,6 +982,13 @@ const mascotBaseLines=[
  'のんびりしていいんだよ〜',
  '水分補給もわすれずにね'
 ];
+const feedReplies=[
+ 'もぐもぐ...おいしい！ありがとう！💕',
+ 'わーい！ごはんごはん！',
+ 'おなかいっぱい！元気でたよ！',
+ 'ありがとう！ほっぺがおちそう〜',
+ 'もっと食べたくなっちゃうな😋'
+];
 let bubbleTimer=null, talkInterval=null, happyTimer=null;
 function poyoHappy(){
  $('mascotSvg').classList.add('happy-eyes');
@@ -807,6 +1008,12 @@ function mascotSay(text){
   if(h>=22||h<2) allLines.push('そろそろ寝るじゅんびしようね');
   if(rainOn) allLines.push('雨の音、落ち着くね','雨といっしょにゆっくりしよう');
   if(audio.src && !audio.paused) allLines.push('いい曲だね〜♪');
+  
+  // たまにアプリの説明をする
+  if(Math.random() < 0.3) {
+    allLines.push(...appDescriptionLines);
+  }
+  
   line=allLines[Math.floor(Math.random()*allLines.length)];
  }
  
@@ -827,7 +1034,60 @@ function setMascotTalk(v){
  clearInterval(talkInterval);
  if(v)talkInterval=setInterval(()=>{if(Math.random()<0.6)mascotSay()},45000);
 }
-$('mascotBtn').onclick=()=>mascotSay();
+$('mascotBtn').onclick=(e)=>{e.stopPropagation(); mascotSay();
+ $('mascotMenu').style.display = 'flex';
+ $('mascotJanken').style.display = 'none';
+ clearTimeout(bubbleTimer);
+ bubbleTimer = setTimeout(()=>{ $('mascotBubble').classList.remove('show'); $('mascotMenu').style.display = 'none'; $('mascotJanken').style.display = 'none'; }, 6000);
+};
+
+$('poyoTalkBtn').onclick = (e) => {
+ e.stopPropagation();
+ $('mascotMenu').style.display = 'none';
+ mascotSay();
+};
+
+$('poyoFeedBtn').onclick = (e) => {
+ e.stopPropagation();
+ if(coins < 1) { mascotSay('コインが足りないよ〜🪙'); return; }
+ coins -= 1; saveEconomy();
+ mascotSay(feedReplies[Math.floor(Math.random() * feedReplies.length)]);
+ poyoHappy();
+ $('mascotMenu').style.display = 'none';
+};
+
+$('poyoJankenBtn').onclick = (e) => {
+ e.stopPropagation();
+ $('mascotMenu').style.display = 'none';
+ $('mascotJanken').style.display = 'flex';
+ $('mascotText').textContent = 'じゃん、けん、ぽん！どれを出す？';
+ clearTimeout(bubbleTimer);
+ bubbleTimer = setTimeout(()=>{ $('mascotBubble').classList.remove('show'); $('mascotJanken').style.display = 'none'; }, 6000);
+};
+
+document.querySelectorAll('.j-hand').forEach(btn => {
+ btn.onclick = (e) => {
+  e.stopPropagation();
+  const user = btn.dataset.hand;
+  const hands = ['✊', '✌️', '✋'];
+  const poyo = hands[Math.floor(Math.random()*3)];
+  $('mascotJanken').style.display = 'none';
+  
+  let result = '引き分け！';
+  if(user === poyo) { result = 'あー、引き分けだ！もういっかい！'; }
+  else if((user==='✊'&&poyo==='✌️') || (user==='✌️'&&poyo==='✋') || (user==='✋'&&poyo==='✊')) {
+   result = 'ぽよの負け〜！つよいね！🎁 +2🪙';
+   coins += 2; saveEconomy();
+   poyoHappy();
+  } else {
+   result = 'ぽよの勝ち！やったー！';
+   poyoHappy();
+  }
+  mascotSay(`ぽよは「${poyo}」！ ${result}`);
+ };
+});
+
+
 ['mascotToggle','mascotToggle2'].forEach(id=>$(id).onchange=e=>setMascotVisible(e.target.checked));
 $('mascotTalkToggle').onchange=e=>setMascotTalk(e.target.checked);
 setMascotVisible(localStorage.getItem('poyo-mascot')!=='0');
@@ -847,7 +1107,13 @@ function saveDraft(){
  if(draft.title||draft.body) localStorage.setItem(DRAFT_KEY,JSON.stringify(draft));
  else localStorage.removeItem(DRAFT_KEY);
 }
-['noteTitle','noteCategory','noteTag','noteBody'].forEach(id=>$(id).addEventListener('input',saveDraft));
+['noteTitle','noteCategory','noteTag'].forEach(id=>$(id).addEventListener('input',saveDraft));
+$('noteBody').addEventListener('input', (e) => {
+  saveDraft();
+  trackTypingForCoins();
+  updateCharCount();
+});
+
 function restoreDraft(){
  try{
   const d=JSON.parse(localStorage.getItem(DRAFT_KEY));
@@ -868,7 +1134,7 @@ function restoreDraft(){
 function rowFor(str){
  let s=(str||'').trim().charAt(0);
  if(!s)return 'その他';
- s=s.normalize('NFKC').replace(/[\u30a1-\u30f6]/g,ch=>String.fromCharCode(ch.charCodeAt(0)-0x60));
+ s=s.normalize('NFKC').replace(/[ァ-ヶ]/g,ch=>String.fromCharCode(ch.charCodeAt(0)-0x60));
  const map={'が':'か','ぎ':'か','ぐ':'か','げ':'か','ご':'か','ざ':'さ','じ':'さ','ず':'さ','ぜ':'さ','ぞ':'さ','だ':'た','ぢ':'た','づ':'た','で':'た','ど':'た','ば':'は','び':'は','ぶ':'は','べ':'は','ぼ':'は','ぱ':'は','ぴ':'は','ぷ':'は','ぺ':'は','ぽ':'は','ぁ':'あ','ぃ':'あ','ぅ':'あ','ぇ':'あ','ぉ':'あ','ゃ':'や','ゅ':'や','ょ':'や'};
  if(map[s])return map[s];
  const groups=[['あ','い','う','え','お'],['か','き','く','け','こ'],['さ','し','す','せ','そ'],['た','ち','つ','て','と'],['な','に','ぬ','ね','の'],['は','ひ','ふ','へ','ほ'],['ま','み','む','め','も'],['や','ゆ','よ'],['ら','り','る','れ','ろ'],['わ','を','ん']];
@@ -998,16 +1264,51 @@ $('importFile').onchange=async e=>{
  e.target.value='';
 };
 
-function showModal(id){if(id==='drawModal'){/* 初期化処理が必要ならここに */}$(id).classList.add('show')}
+// メニュー、モーダル制御
+function showModal(id){
+  if(id==='drawModal'){
+    resizeCanvas();
+  }
+  $(id).classList.add('show');
+}
 function closeModal(id){$(id).classList.remove('show')}
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>closeModal(b.dataset.close));
 $('menuOpen').onclick=()=>showModal('menuModal');
+$('menuDraw').onclick=()=>{ closeModal('menuModal'); showModal('drawModal'); };
 $('menuFriends').onclick=()=>{ closeModal('menuModal'); renderFriends(); showModal('friendsModal'); };
 $('menuShop').onclick=()=>{ closeModal('menuModal'); previewId=equipped; renderShop(); showModal('shopModal'); };
 $('menuSettings').onclick=()=>{ closeModal('menuModal'); showModal('settingsModal'); };
 $('menuLogin').onclick=()=>{ closeModal('menuModal'); showModal('loginModal'); };
-$('drawOpen').onclick=()=>showModal('drawModal');
-['menuModal','loginModal','settingsModal','drawModal','detailModal','shopModal','trashModal','friendsModal'].forEach(id=>$(id).addEventListener('click',e=>{if(e.target===$(id))closeModal(id)}));
+
+$('menuProfileEdit').onclick=()=>{
+  closeModal('menuModal');
+  $('profileNameInput').value = profile.name;
+  $('profileBioInput').value = profile.bio;
+  document.querySelectorAll('.profile-icon-btn').forEach(btn => {
+    btn.classList.remove('active');
+    if(btn.dataset.icon === profile.icon) btn.classList.add('active');
+  });
+  showModal('profileModal');
+};
+$('profileIconPicker').addEventListener('click', e => {
+  if(e.target.classList.contains('profile-icon-btn')) {
+    document.querySelectorAll('.profile-icon-btn').forEach(b => b.classList.remove('active'));
+    e.target.classList.add('active');
+  }
+});
+$('saveProfileBtn').onclick = () => {
+  profile.name = $('profileNameInput').value.trim() || '名無しさん';
+  profile.bio = $('profileBioInput').value.trim();
+  const activeIcon = document.querySelector('.profile-icon-btn.active');
+  profile.icon = activeIcon ? activeIcon.dataset.icon : '😀';
+  saveProfile();
+  closeModal('profileModal');
+  showModal('menuModal');
+  mascotSay('プロフィールを更新したよ！');
+};
+
+
+['menuModal','loginModal','settingsModal','drawModal','detailModal','shopModal','trashModal','friendsModal', 'profileModal'].forEach(id=>$(id).addEventListener('click',e=>{if(e.target===$(id))closeModal(id)}));
 $('signupBtn').onclick=$('signinBtn').onclick=()=>{$('authStatus').textContent='ログイン機能はまだ未接続です。Firebaseのプロジェクト設定を追加すると有効になります。'};
 
 function setDark(v){document.body.classList.toggle('dark',v);$('darkToggle').checked=$('darkToggle2').checked=v;$('themeBtn').textContent=v?'☀':'☾';localStorage.setItem('poyo-dark',v?'1':'0')}
@@ -1100,35 +1401,53 @@ function stopMidi(){
  midiPlaying=false;
  if(midiTimer){clearTimeout(midiTimer);midiTimer=null}
 }
+
+// ピロピロ音（MIDI簡易再生）を改善
 async function playSimpleMidi(arrayBuffer){
  stopMidi();audio.pause();
  try{
   audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();
   await audioCtx.resume();
   const data=new Uint8Array(arrayBuffer);
+  
+  // より良いMIDIパース (非常に簡易的だが和音対応)
   const notesSeq=[];
+  let timeOffset = 0;
   for(let i=0;i<data.length-2;i++){
    if((data[i]&0xF0)===0x90 && data[i+2]>0 && data[i+1]<128){
-    notesSeq.push(data[i+1]);
-    if(notesSeq.length>200)break;
+     notesSeq.push({ note: data[i+1], vel: data[i+2], time: timeOffset });
+     timeOffset += 100; // 仮のタイミング
    }
   }
+  
   if(!notesSeq.length){$('trackSub').textContent='MIDIの再生データを検出できませんでした';return}
   midiPlaying=true;$('playBtn').textContent='Ⅱ';
   let idx=0;
   function step(){
    if(!midiPlaying)return;
    if(idx>=notesSeq.length){nextTrack();return}
-   const n=notesSeq[idx++];
-   const freq=440*Math.pow(2,(n-69)/12);
-   const osc=audioCtx.createOscillator(), g=audioCtx.createGain();
-   osc.type='triangle';osc.frequency.value=freq;
-   const vol=Number($('musicVolume').value)*0.22;
-   g.gain.setValueAtTime(vol,audioCtx.currentTime);
-   g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+0.35);
-   osc.connect(g).connect(audioCtx.destination);
-   osc.start();osc.stop(audioCtx.currentTime+0.36);
-   midiTimer=setTimeout(step,280);
+   
+   // 同時発音数を増やす (和音っぽく)
+   const notesToPlay = [];
+   let currentT = notesSeq[idx].time;
+   while(idx < notesSeq.length && notesSeq[idx].time - currentT < 50) {
+     notesToPlay.push(notesSeq[idx]);
+     idx++;
+   }
+   
+   notesToPlay.forEach(n => {
+     const freq=440*Math.pow(2,(n.note-69)/12);
+     const osc=audioCtx.createOscillator(), g=audioCtx.createGain();
+     osc.type='sine'; // ピロピロ感を減らすためにsineに
+     osc.frequency.value=freq;
+     const vol=(Number($('musicVolume').value)*0.15) * (n.vel/127);
+     g.gain.setValueAtTime(vol,audioCtx.currentTime);
+     g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+0.5); // 余韻を少し長く
+     osc.connect(g).connect(audioCtx.destination);
+     osc.start();osc.stop(audioCtx.currentTime+0.5);
+   });
+   
+   midiTimer=setTimeout(step, notesToPlay.length > 0 ? 150 : 50);
   }
   step();
  }catch{
@@ -1144,6 +1463,12 @@ function renderPlaylist(){
 function playTrack(idx){
  if(idx<0||idx>=playlist.length)return;
  stopMidi();
+ 
+ // スキップ時のバグ修正：前の曲を完全に停止
+ audio.pause();
+ audio.removeAttribute('src');
+ audio.load();
+ 
  currentIdx=idx;
  const t=playlist[idx];
  $('trackName').textContent=t.name;
@@ -1156,7 +1481,11 @@ function playTrack(idx){
   audioUrl=URL.createObjectURL(t.blob);
   audio.src=audioUrl;
   $('trackSub').textContent=`プレイリスト (${idx+1}/${playlist.length})`;
-  audio.play().catch(e=>{alert('この音楽は再生できませんでした。ファイルが対応していない形式かもしれません。');$('playBtn').textContent='▶'});
+  audio.play().catch(e=>{
+    console.error(e);
+    alert('この音楽は再生できませんでした。');
+    $('playBtn').textContent='▶';
+  });
  }
  renderPlaylist();
 }
@@ -1175,17 +1504,28 @@ function nextTrack(){
  }
  playTrack((currentIdx+1)%playlist.length);
 }
-function prevTrack(){if(!playlist.length)return;playTrack((currentIdx-1+playlist.length)%playlist.length)}
+function prevTrack(){
+  if(!playlist.length)return;
+  // 再生時間が3秒以上なら曲の頭出し
+  if(!midiPlaying && audio.currentTime > 3) {
+    audio.currentTime = 0;
+    return;
+  }
+  playTrack((currentIdx-1+playlist.length)%playlist.length);
+}
 
 $('shuffleBtn').onclick=()=>{
  shuffleMode=!shuffleMode;
  $('shuffleBtn').classList.toggle('active-mode',shuffleMode);
 };
+
+// リピート機能追加 (0:off, 1:all, 2:one)
 $('repeatBtn').onclick=()=>{
  repeatMode=(repeatMode+1)%3;
  const b=$('repeatBtn');
- b.textContent=repeatMode===2?'🔂':'🔁';
- b.classList.toggle('active-mode',repeatMode!==0);
+ if(repeatMode===0) { b.textContent='🔁'; b.title="リピート (オフ)"; b.classList.remove('active-mode'); }
+ else if(repeatMode===1) { b.textContent='🔁'; b.title="リピート (全曲)"; b.classList.add('active-mode'); }
+ else { b.textContent='🔂'; b.title="リピート (1曲)"; b.classList.add('active-mode'); }
 };
 
 audio.onplay=()=>$('playBtn').textContent='Ⅱ';
@@ -1241,6 +1581,66 @@ const layers = ['layer1', 'layer2', 'layer3'].map(id => $(id));
 let activeLayer = $('layer2'); // 初期アクティブ
 let activeCtx = activeLayer.getContext('2d');
 let drawing=false, drawTool='pen', last=null;
+let layerHistory = { layer1: [], layer2: [], layer3: [] };
+function saveHistory() {
+  const id = activeLayer.id;
+  layerHistory[id].push(activeLayer.toDataURL());
+  if(layerHistory[id].length > 20) layerHistory[id].shift();
+}
+if($('undoBtn')) {
+  $('undoBtn').onclick = () => {
+    const id = activeLayer.id;
+    if(layerHistory[id].length > 0) {
+      const dataUrl = layerHistory[id].pop();
+      const img = new Image();
+      img.onload = () => {
+        activeCtx.clearRect(0, 0, activeLayer.width, activeLayer.height);
+        activeCtx.drawImage(img, 0, 0);
+      };
+      img.src = dataUrl;
+    } else {
+      activeCtx.clearRect(0, 0, activeLayer.width, activeLayer.height);
+    }
+  };
+}
+
+function resizeCanvas() {
+  const container = $('drawCanvasContainer');
+  const w = container.clientWidth;
+  const h = container.clientHeight;
+  
+  if(w === 0 || h === 0) return; // モーダル非表示時はスキップ
+  
+  [bgCanvas, ...layers].forEach(c => {
+    // 既存の絵を保持するためのテンポラリキャンバス
+    const tempCanvas = document.createElement('canvas');
+    tempCanvas.width = c.width || w;
+    tempCanvas.height = c.height || h;
+    const tCtx = tempCanvas.getContext('2d');
+    if(c.width > 0 && c.height > 0) tCtx.drawImage(c, 0, 0);
+    
+    c.width = w;
+    c.height = h;
+    
+    // 背景キャンバスのみ白で塗りつぶす
+    if(c.id === 'bgCanvas') {
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, w, h);
+    }
+    
+    // 元の絵を描き戻す
+    if(c.id !== 'bgCanvas') {
+       const ctx = c.getContext('2d');
+       ctx.drawImage(tempCanvas, 0, 0);
+    }
+  });
+  activeCtx = activeLayer.getContext('2d', {willReadFrequently: true});
+}
+
+window.addEventListener('resize', () => {
+  if($('drawModal').classList.contains('show')) resizeCanvas();
+});
 
 // レイヤーUI操作
 document.querySelectorAll('.layer-item').forEach(item => {
@@ -1329,8 +1729,8 @@ function floodFill(ctx, startX, startY, fillColorHex) {
 }
 
 // ツール共通のイベントリスナー（コンテナで受ける）
-const container = $('drawCanvasContainer');
-container.addEventListener('pointerdown', e => {
+const drawContainer = $('drawCanvasContainer');
+drawContainer.addEventListener('pointerdown', e => {
  if(!activeLayer) return;
  const p = getPoint(e, activeLayer);
  
@@ -1350,30 +1750,36 @@ container.addEventListener('pointerdown', e => {
   return;
  }
  
+ saveHistory();
  drawing = true; last = p;
  activeLayer.setPointerCapture(e.pointerId);
 });
 
-container.addEventListener('pointermove', e => {
+drawContainer.addEventListener('pointermove', e => {
  if(!drawing) return;
  const p = getPoint(e, activeLayer);
- let baseSize = Number($('drawSize').value) * (activeLayer.width / activeLayer.clientWidth);
+ 
+ // 表示サイズと実キャンバスサイズの比率
+ const scaleX = activeLayer.width / activeLayer.clientWidth;
+ let baseSize = Number($('drawSize').value) * scaleX;
+ let opacity = Number($('drawOpacity').value) / 100;
  
  activeCtx.lineCap = 'round'; activeCtx.lineJoin = 'round';
  activeCtx.shadowBlur = 0; activeCtx.shadowColor = 'transparent';
  
  if(drawTool === 'erase') {
   activeCtx.globalCompositeOperation = 'destination-out';
+  activeCtx.globalAlpha = opacity;
   activeCtx.lineWidth = baseSize * 2;
   activeCtx.strokeStyle = 'rgba(0,0,0,1)';
  } else if(drawTool === 'marker') {
   activeCtx.globalCompositeOperation = 'source-over';
-  activeCtx.globalAlpha = 0.4;
+  activeCtx.globalAlpha = opacity * 0.4;
   activeCtx.lineWidth = baseSize;
   activeCtx.strokeStyle = $('drawColor').value;
  } else if(drawTool === 'brush') {
   activeCtx.globalCompositeOperation = 'source-over';
-  activeCtx.globalAlpha = 1.0;
+  activeCtx.globalAlpha = opacity;
   activeCtx.lineWidth = baseSize;
   activeCtx.strokeStyle = $('drawColor').value;
   activeCtx.shadowBlur = baseSize / 2;
@@ -1381,7 +1787,7 @@ container.addEventListener('pointermove', e => {
  } else {
   // pen
   activeCtx.globalCompositeOperation = 'source-over';
-  activeCtx.globalAlpha = 1.0;
+  activeCtx.globalAlpha = opacity;
   activeCtx.lineWidth = baseSize;
   activeCtx.strokeStyle = $('drawColor').value;
  }
@@ -1391,8 +1797,12 @@ container.addEventListener('pointermove', e => {
  last = p;
 });
 
-container.addEventListener('pointerup', () => drawing=false);
-container.addEventListener('pointercancel', () => drawing=false);
+drawContainer.addEventListener('pointerup', () => drawing=false);
+drawContainer.addEventListener('pointercancel', () => drawing=false);
+
+// UI更新
+$('drawSize').addEventListener('input', e => { $('drawSizeVal').textContent = e.target.value; });
+$('drawOpacity').addEventListener('input', e => { $('drawOpacityVal').textContent = e.target.value; });
 
 // ツール切り替えUIロジック
 document.querySelectorAll('.draw-tool-btn').forEach(btn => {
@@ -1438,50 +1848,74 @@ $('downloadDrawing').onclick = () => {
 for(let i=0;i<18;i++){let s=document.createElement('span');$('loadbar').appendChild(s)}setTimeout(()=>$('loading').classList.add('hide'),2000);
 render();
 restoreDraft();
+updateMenuProfileUI();
 
-/* --- Friends & Chat Demo --- */
-const FRIENDS_KEY = 'poyo-friends-v1';
-const CHAT_KEY = 'poyo-chats-v1';
-// ダミーフレンド
+/* --- Friends & Chat: Poppy GPT Integration --- */
+const FRIENDS_KEY = 'poyo-friends-v2';
+const CHAT_KEY = 'poyo-chats-v2';
+
+// デフォルトフレンドとしてポッピーGPTを登録
 let friends = JSON.parse(localStorage.getItem(FRIENDS_KEY)) || [
- { id: 'dummy_1', name: 'さくら', lastGift: '' },
- { id: 'dummy_2', name: 'ノート君', lastGift: '' }
+ { id: 'poppy_gpt', name: 'ポッピーGPT', icon: '🤖', isAI: true, bio: 'おしゃべりAIだよ！' }
 ];
+
+// 他のダミーユーザー（検索用）
+const DUMMY_USERS = [
+  { id: 'user_star', name: 'ほしぞら', icon: '🌟', bio: '夜更かしが得意です' },
+  { id: 'user_cat', name: 'ねこ太郎', icon: '🐱', bio: 'にゃーん' },
+  { id: 'user_music', name: 'メロディ', icon: '🎵', bio: '音楽が好き！' }
+];
+
 let chats = JSON.parse(localStorage.getItem(CHAT_KEY)) || {};
 let activeChatId = null;
-
-if($('friendsOpen')) {
- 
-}
 
 function renderFriends() {
  const list = $('friendListContainer');
  if(!list) return;
  list.innerHTML = friends.map(f => {
-  const today = new Date().toLocaleDateString();
-  const canGift = f.lastGift !== today;
   return `<div class="friend-item" data-fid="${f.id}">
-   <span>👤 ${esc(f.name)}</span>
+   <span style="display:flex; align-items:center; gap:8px;">
+     <span style="font-size:20px;">${f.icon || '👤'}</span>
+     <span style="display:flex; flex-direction:column;">
+       <b style="font-size:14px;">${esc(f.name)}</b>
+       ${f.isAI ? '<small style="color:var(--accent); font-size:10px;">AI アシスタント</small>' : ''}
+     </span>
+   </span>
    <div class="friend-actions">
     <button class="btn chat-btn" style="background:var(--accent2);border-color:var(--accent);">💬 チャット</button>
-    <button class="btn gift-btn" ${canGift ? '' : 'disabled'}>${canGift ? '🎁 ギフト' : '済'}</button>
    </div>
   </div>`;
  }).join('');
 }
 
-if($('addFriendBtn')) {
- $('addFriendBtn').onclick = () => {
-  const id = $('addFriendInput').value.trim();
-  if(!id) return;
-  if(friends.some(f => f.id === id)) { alert('すでに追加されています'); return; }
-  friends.push({ id, name: '新規フレンド ('+id+')', lastGift: '' });
-  localStorage.setItem(FRIENDS_KEY, JSON.stringify(friends));
-  $('addFriendInput').value = '';
-  renderFriends();
-  mascotSay('新しいお友達が追加されたよ！');
- };
-}
+// フレンド検索機能
+$('searchFriendBtn').onclick = () => {
+  const q = $('searchFriendInput').value.trim();
+  const res = $('searchFriendResult');
+  if(!q) { res.textContent = '名前を入力してね'; return; }
+  
+  if(q === profile.name) {
+    res.textContent = 'それはあなた自身の名前だよ！'; return;
+  }
+  
+  const found = DUMMY_USERS.find(u => u.name.includes(q) || u.id.includes(q));
+  if(found) {
+    if(friends.some(f => f.id === found.id)) {
+      res.textContent = `「${found.name}」はすでにフレンドだよ！`;
+    } else {
+      res.innerHTML = `見つけた！ <b>${found.icon} ${found.name}</b> <button id="addSearchedFriendBtn" class="btn primary" style="padding:4px 8px; font-size:11px; margin-left:8px;">追加</button>`;
+      $('addSearchedFriendBtn').onclick = () => {
+        friends.push({ id: found.id, name: found.name, icon: found.icon, isAI: false, bio: found.bio });
+        localStorage.setItem(FRIENDS_KEY, JSON.stringify(friends));
+        renderFriends();
+        res.textContent = '追加しました！';
+        mascotSay('新しいフレンドができたね！');
+      };
+    }
+  } else {
+    res.textContent = '見つかりませんでした...';
+  }
+};
 
 if($('friendListContainer')) {
  $('friendListContainer').addEventListener('click', e => {
@@ -1490,21 +1924,11 @@ if($('friendListContainer')) {
   const fid = item.dataset.fid;
   const friend = friends.find(f => f.id === fid);
   
-  // ギフト送信
-  if(e.target.classList.contains('gift-btn') && !e.target.disabled) {
-   friend.lastGift = new Date().toLocaleDateString();
-   localStorage.setItem(FRIENDS_KEY, JSON.stringify(friends));
-   renderFriends();
-   // 相手に送る設定だが、デモなので自分にもコインを入れておく演出
-   coins += 5; saveEconomy();
-   mascotSay(`${friend.name}さんにギフトを送ったよ！`); poyoHappy();
-   return;
-  }
-  
   // チャットを開く
   if(e.target.classList.contains('chat-btn')) {
    activeChatId = fid;
-   $('chatTargetName').textContent = `💬 ${friend.name} とのチャット`;
+   $('chatTargetIcon').textContent = friend.icon || '👤';
+   $('chatTargetName').textContent = `${friend.name}`;
    $('chatInputArea').style.opacity = '1';
    $('chatInputArea').style.pointerEvents = 'auto';
    renderChat();
@@ -1524,6 +1948,38 @@ function renderChat() {
  msgBox.scrollTop = msgBox.scrollHeight;
 }
 
+// ポッピーGPTの簡易返答ロジック
+function getPoppyResponse(text) {
+  const t = text.toLowerCase();
+  const h = new Date().getHours();
+  let timeG = h<5?'こんな時間に起きてて大丈夫ポピ？':h<11?'おはようポピ！':h<17?'こんにちはポピ！':h<22?'こんばんはポピ！':'夜遅いから無理しないでねポピ！';
+
+  if(t.includes('おはよう') || t.includes('こんにちは') || t.includes('こんばんは') || t.includes('やっほ')) return timeG;
+  if(t.includes('ありがとう') || t.includes('さんきゅ')) return 'どういたしましてポピ！いつでも頼ってねポピ✨';
+  if(t.includes('使い方') || t.includes('教えて') || t.includes('できること')) return '私はポッピーGPTポピ！ノートを書いたり、音楽を流したり、ぽよの着せ替えをしてリラックスしてねポピ。';
+  if(t.includes('疲れた') || t.includes('つかれた') || t.includes('しんどい')) return 'お疲れ様ポピ...あたたかいお茶でも飲んでゆっくり休んでねポピ☕ ぽよと一緒にいるポピ！';
+  if(t.includes('かわいい') || t.includes('可愛い') || t.includes('すき') || t.includes('好き')) return 'えへへ、照れるポピ...ありがとうポピ！🤖✨ ずっと一緒にいるポピよ！';
+  if(t.includes('ぽよ')) return 'ぽよはとっても可愛いポピね！いっぱいご飯をあげると喜ぶポピ。';
+  if(t.includes('ひま') || t.includes('暇')) return 'ひまなの？じゃあ一緒にお絵描きするか、ぽよの着せ替えでもして遊ぶポピ！🎨';
+  if(t.includes('今何時') || t.includes('時間')) return `今は${h}時台ポピ！時間はあっという間ポピね。`;
+  if(t.includes('天気') || t.includes('雨')) return 'お空の様子はどうポピ？晴れても雨でも、ここは君だけの落ち着く場所ポピ！';
+  if(t.includes('おはよう')) return 'おはようポピ！今日もマイペースにがんばるポピ！';
+  if(t.includes('おやすみ')) return 'おやすみなさいポピ〜。いい夢見てねポピ💤';
+
+  const randomReplies = [
+    'なるほどポピ！',
+    'ふむふむ、それでそれで？ポピ',
+    'ポピピ！いいと思うポピ！',
+    'そうだねポピ〜',
+    'すごいポピ！天才かもしれないポピ！',
+    'うんうん、聞いてるポピよ。',
+    'それは面白いポピね！',
+    'もっとお話ししたいポピ！',
+    'ポピピ...！（嬉しそうにしている）'
+  ];
+  return randomReplies[Math.floor(Math.random() * randomReplies.length)];
+}
+
 if($('chatSendBtn')) {
  $('chatSendBtn').onclick = () => {
   if(!activeChatId) return;
@@ -1536,19 +1992,27 @@ if($('chatSendBtn')) {
   $('chatInput').value = '';
   renderChat();
   
-  // デモ返信 (少し遅れて返ってくる)
+  const friend = friends.find(f => f.id === activeChatId);
+  
+  // 返信を生成
   setTimeout(() => {
-   const replies = ['いいね！', 'そうなんだ！', 'ぽよ〜', 'また明日ね！'];
-   chats[activeChatId].push({ isMe: false, text: replies[Math.floor(Math.random() * replies.length)] });
+   let replyText = '';
+   if(friend.isAI) {
+     replyText = getPoppyResponse(text);
+   } else {
+     const replies = ['いいね！', 'そうなんだ！', 'おもしろいね〜', 'また明日ね！'];
+     replyText = replies[Math.floor(Math.random() * replies.length)];
+   }
+   
+   chats[activeChatId].push({ isMe: false, text: replyText });
    localStorage.setItem(CHAT_KEY, JSON.stringify(chats));
    if(activeChatId === activeChatId) renderChat(); // まだ同じ人を開いていれば更新
-  }, 1500);
+  }, 1000 + Math.random()*1000);
  };
 }
 /* --- End Friends --- */
 
-/* --- 癒やし機能＆フレンド拡張 --- */
-
+/* --- 癒やし機能拡張 --- */
 // 1. フォント変更
 if($('fontSelect')){
  $('fontSelect').value = localStorage.getItem('poyo-font') || '"Zen Maru Gothic", ui-rounded, sans-serif';
@@ -1678,98 +2142,6 @@ window.updateRainParams = function(){
   if(rainGain){rainGain.gain.value=vol*p.gain}
  }
 }
-
-// 3. ぽよのお世話・ミニゲーム
-$('mascotBtn').onclick = (e) => {
- e.stopPropagation();
- mascotSay();
- $('mascotMenu').style.display = 'flex';
- $('mascotJanken').style.display = 'none';
- clearTimeout(bubbleTimer);
- bubbleTimer = setTimeout(()=>{ $('mascotBubble').classList.remove('show'); $('mascotMenu').style.display = 'none'; $('mascotJanken').style.display = 'none'; }, 6000);
-};
-
-$('poyoTalkBtn').onclick = (e) => {
- e.stopPropagation();
- $('mascotMenu').style.display = 'none';
- mascotSay();
-};
-
-$('poyoFeedBtn').onclick = (e) => {
- e.stopPropagation();
- if(coins < 1) { mascotSay('コインが足りないよ〜🪙'); return; }
- coins -= 1; saveEconomy();
- mascotSay('もぐもぐ...おいしい！ありがとう！💕');
- poyoHappy();
- $('mascotMenu').style.display = 'none';
-};
-
-$('poyoJankenBtn').onclick = (e) => {
- e.stopPropagation();
- $('mascotMenu').style.display = 'none';
- $('mascotJanken').style.display = 'flex';
- $('mascotText').textContent = 'じゃん、けん、ぽん！どれを出す？';
- clearTimeout(bubbleTimer);
- bubbleTimer = setTimeout(()=>{ $('mascotBubble').classList.remove('show'); $('mascotJanken').style.display = 'none'; }, 6000);
-};
-
-document.querySelectorAll('.j-hand').forEach(btn => {
- btn.onclick = (e) => {
-  e.stopPropagation();
-  const user = btn.dataset.hand;
-  const hands = ['✊', '✌️', '✋'];
-  const poyo = hands[Math.floor(Math.random()*3)];
-  $('mascotJanken').style.display = 'none';
-  
-  let result = '引き分け！';
-  if(user === poyo) { result = 'あー、引き分けだ！もういっかい！'; }
-  else if((user==='✊'&&poyo==='✌️') || (user==='✌️'&&poyo==='✋') || (user==='✋'&&poyo==='✊')) {
-   result = 'ぽよの負け〜！つよいね！🎁 +2🪙';
-   coins += 2; saveEconomy();
-   poyoHappy();
-  } else {
-   result = 'ぽよの勝ち！やったー！';
-   poyoHappy();
-  }
-  mascotSay(`ぽよは「${poyo}」！ ${result}`);
- };
-});
-
-
-
-// 5. 一緒にお絵かき
-let coopDrawInterval = null;
-if($('coopDrawBtn')){
- $('coopDrawBtn').onclick = function(){
-  if(coopDrawInterval){
-   clearInterval(coopDrawInterval);
-   coopDrawInterval = null;
-   this.textContent = '👥 フレンドと一緒にお絵かき（デモ: オフ）';
-   this.classList.remove('primary');
-  } else {
-   this.textContent = '👥 フレンドと一緒にお絵かき（デモ: オン）';
-   this.classList.add('primary');
-   mascotSay('誰かが絵を描きに来てくれたよ！'); poyoHappy();
-   
-   coopDrawInterval = setInterval(()=>{
-    if($('drawModal').classList.contains('show')){
-     const ctx = $('layer3').getContext('2d');
-     ctx.beginPath();
-     let sx = Math.random() * 800, sy = Math.random() * 500;
-     ctx.moveTo(sx, sy);
-     let ex = sx + (Math.random() * 100 - 50);
-     let ey = sy + (Math.random() * 100 - 50);
-     ctx.lineTo(ex, ey);
-     ctx.strokeStyle = `hsl(${Math.random()*360}, 70%, 60%)`;
-     ctx.lineWidth = Math.random() * 15 + 3;
-     ctx.lineCap = 'round';
-     ctx.stroke();
-    }
-   }, 1500);
-  }
- };
-}
-/* --- 追加分ここまで --- */
 </script>
 </body>
 </html>
