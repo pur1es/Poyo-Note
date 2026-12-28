@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eaf5f8">
+<title>poyo note</title>
+<style>
+:root{color-scheme:light;--bg:#edf6f8;--panel:rgba(255,255,255,.78);--panel2:#f8fcfd;--ink:#344957;--muted:#8297a3;--line:rgba(139,174,188,.24);--accent:#8fc7d9;--accent2:#d8eef3;--shadow:0 16px 45px rgba(74,116,132,.12);--danger:#c97979}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:ui-rounded,"Hiragino Maru Gothic ProN","Noto Sans JP",system-ui,sans-serif;color:var(--ink)}
+body{background:linear-gradient(140deg,#e8f4f7,#f5fafb 55%,#e5f1f5);transition:background .3s,color .3s;overflow-x:hidden}
+body.dark{color-scheme:dark;--bg:#17252d;--panel:rgba(31,48,58,.86);--panel2:#223640;--ink:#e3eef1;--muted:#a2b6bf;--line:rgba(167,203,215,.15);--accent:#80b9ce;--accent2:#294957;--shadow:0 18px 48px rgba(0,0,0,.25);background:linear-gradient(140deg,#15232b,#1d303a 60%,#172932)}
+#rain{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;opacity:.52}
+.app{max-width:1180px;margin:auto;padding:25px 22px 70px;position:relative}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:17px;display:grid;place-items:center;background:linear-gradient(145deg,#d7f0f5,#9bcddd);color:#fff;font-size:24px;box-shadow:0 8px 20px #a8cfdb66}
+.brand h1{font-size:21px;letter-spacing:.04em;margin:0}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.17em;margin-top:3px}
+.header-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.btn,.iconbtn,select,.input,textarea{font:inherit}.btn,.iconbtn{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:13px;padding:10px 13px;cursor:pointer;transition:.18s;box-shadow:0 3px 12px #547b8b0a}.btn:hover,.iconbtn:hover{transform:translateY(-1px);border-color:var(--accent)}.btn.primary{background:linear-gradient(110deg,#a9d9e5,#c4e8ed);color:#244a58;border:0;font-weight:700}.iconbtn{width:42px;height:42px;padding:0;font-size:17px}
+.hero{padding:24px 26px;border:1px solid #ffffff9c;border-radius:25px;background:linear-gradient(115deg,#ffffffb8,#e8f6f8b8);box-shadow:var(--shadow);margin-bottom:20px;backdrop-filter:blur(12px)}
+body.dark .hero{background:linear-gradient(115deg,#263e49d9,#203640d9);border-color:var(--line)}
+.kicker{font-size:10px;letter-spacing:.2em;color:#78afc1;font-weight:800}.hero h2{font-size:clamp(25px,4vw,36px);font-weight:650;margin:7px 0}.hero p{margin:0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:330px minmax(0,1fr);gap:18px;align-items:start}
+.panel{background:var(--panel);border:1px solid #ffffffb8;border-radius:22px;padding:19px;box-shadow:var(--shadow);backdrop-filter:blur(14px)}
+body.dark .panel{border-color:var(--line)}
+.panel h3{font-size:15px;margin:0 0 15px}.field{margin-bottom:12px}.field label{display:block;font-size:10px;color:var(--muted);letter-spacing:.1em;margin:0 0 6px}
+.input,textarea,select{width:100%;border:1px solid var(--line);border-radius:12px;background:var(--panel2);color:var(--ink);padding:11px 12px;outline:none}
+.input:focus,textarea:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent2)}
+textarea{min-height:142px;resize:vertical;line-height:1.7}
+.formrow{display:grid;grid-template-columns:1fr 1fr;gap:9px}.form-actions{display:flex;gap:8px}.form-actions .btn{flex:1}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.hint{font-size:10px;color:var(--muted);line-height:1.6;margin-top:10px}
+.maincol{min-width:0}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:3px 0 12px}.sectionhead h3{font-size:16px;margin:0}.count{font-size:11px;color:var(--muted)}
+.filters{display:grid;grid-template-columns:1.3fr .8fr .9fr;gap:8px;margin-bottom:10px}.kana{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 15px}.kana button{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:9px;min-width:31px;padding:6px 7px;font-size:11px;cursor:pointer}.kana button.active{background:var(--accent2);color:var(--ink);border-color:var(--accent)}
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.note{background:var(--panel);border:1px solid #ffffffc2;border-radius:18px;padding:16px;min-height:165px;box-shadow:0 9px 26px #547b8b12;display:flex;flex-direction:column;backdrop-filter:blur(12px)}body.dark .note{border-color:var(--line)}
+.notehead{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:10px}.tag{font-size:10px;color:#548da1;background:var(--accent2);border-radius:99px;padding:4px 9px}.note time{font-size:9px;color:var(--muted)}.note h4{font-size:15px;margin:0 0 7px;overflow-wrap:anywhere}.note p{font-size:12px;line-height:1.75;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;margin:0}.notefoot{display:flex;gap:7px;margin-top:auto;padding-top:13px}.notefoot button{border:1px solid var(--line);background:var(--panel2);color:var(--muted);padding:6px 9px;border-radius:9px;font-size:10px;cursor:pointer}
+.empty{grid-column:1/-1;border:1px dashed var(--line);border-radius:18px;text-align:center;padding:44px 15px;color:var(--muted);font-size:12px}.empty b{display:block;color:var(--ink);margin-bottom:6px;font-size:14px}
+.bottomgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.player{display:flex;align-items:center;gap:12px}.album{width:54px;height:54px;border-radius:16px;background:linear-gradient(145deg,#d4eef3,#a6cfdd);display:grid;place-items:center;color:#fff;font-size:22px;flex:none}.playerinfo{min-width:0;flex:1}.playerinfo b{font-size:12px;display:block}.playerinfo small{font-size:10px;color:var(--muted)}.playercontrols{display:flex;gap:6px}.playercontrols button{border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:10px;padding:8px 10px;cursor:pointer}.range{width:100%;accent-color:#83bfd1}.settingslist{display:grid;gap:10px}.setting{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12px}.setting small{display:block;color:var(--muted);font-size:10px;margin-top:3px}
+.switch{position:relative;width:43px;height:24px;flex:none}.switch input{opacity:0;width:0;height:0}.slider{position:absolute;inset:0;background:#b9cbd1;border-radius:99px;cursor:pointer;transition:.2s}.slider:before{content:"";position:absolute;width:18px;height:18px;left:3px;top:3px;background:white;border-radius:50%;transition:.2s}.switch input:checked+.slider{background:#83bfd1}.switch input:checked+.slider:before{transform:translateX(19px)}
+.modal{position:fixed;inset:0;background:#172b3580;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.modal.show{display:flex}.modalbox{width:min(520px,100%);max-height:90vh;overflow:auto;background:var(--panel2);color:var(--ink);border-radius:22px;padding:22px;box-shadow:var(--shadow)}.modalbox h3{margin:0 0 8px}.modalbox p{font-size:12px;color:var(--muted);line-height:1.6}.modalactions{display:flex;justify-content:flex-end;gap:8px;margin-top:15px}
+#drawCanvas{width:100%;height:260px;border:1px solid var(--line);border-radius:14px;background:#fff;touch-action:none;display:block}.drawtools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}.drawtools input[type=color]{width:36px;height:34px;border:0;background:transparent}.drawtools input[type=range]{width:100px}
+footer{text-align:center;color:var(--muted);font-size:9px;letter-spacing:.13em;margin:28px 0 0}
+#loading{position:fixed;inset:0;z-index:50;background:#dceef2;display:flex;align-items:center;justify-content:center;transition:opacity .5s,visibility .5s}#loading.hide{opacity:0;visibility:hidden}.loadbox{width:min(440px,86vw);background:#fff;border:1px solid #aabdc3;padding:24px 25px 22px;box-shadow:0 15px 40px #456b7730;color:#40535a}.loadtitle{font-size:18px;margin-bottom:18px}.loadbar{height:17px;border:1px solid #b6c6ca;background:#f4f7f8;padding:2px;display:flex;gap:2px}.loadbar span{background:#8eb9c5;flex:1;animation:fill .9s ease both}.loadbar span:nth-child(n+9){animation-delay:.12s}.loadcaption{text-align:right;font-size:10px;color:#78919a;margin-top:10px}@keyframes fill{from{opacity:.1}to{opacity:1}}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.bottomgrid{grid-template-columns:1fr}.app{padding:17px 13px 50px}.panel{padding:16px}.hero{padding:20px}.notes{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.filters input{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<canvas id="rain"></canvas>
+<div id="loading"><div class="loadbox"><div class="loadtitle">poyo note を読み込み中...</div><div class="loadbar" id="loadbar"></div><div class="loadcaption">PLEASE WAIT · ちょっとだけ待ってね</div></div></div>
+<div class="app">
+<header>
+ <div class="brand"><div class="logo">☁</div><div><h1>poyo note</h1><small>YOUR QUIET LITTLE SPACE</small></div></div>
+ <div class="header-actions"><button class="btn" id="loginOpen">ログイン</button><button class="iconbtn" id="themeBtn" title="ダークモード">☾</button><button class="iconbtn" id="settingsOpen" title="設定">⚙</button></div>
+</header>
+<section class="hero"><div class="kicker">A SOFT PLACE FOR YOUR THOUGHTS</div><h2>雨音といっしょに、ひと休み。</h2><p>思いついたことも、好きなことも。ゆっくり書き留めよう。</p></section>
+<div class="grid">
+ <section class="panel">
+  <h3 id="formTitle">新しいノートを書く</h3>
+  <form id="noteForm">
+   <div class="field"><label for="noteTitle">タイトル</label><input class="input" id="noteTitle" maxlength="80" placeholder="今日のメモ..." required></div>
+   <div class="formrow">
+    <div class="field"><label for="noteCategory">カテゴリー</label><select id="noteCategory"><option>その他</option><option>日常</option><option>学校</option><option>アニメ</option><option>ゲーム</option><option>音楽</option><option>アイデア</option><option>買い物</option><option>勉強</option></select></div>
+    <div class="field"><label for="noteTag">タグ（任意）</label><input class="input" id="noteTag" maxlength="24" placeholder="例：お気に入り"></div>
+   </div>
+   <div class="field"><label for="noteBody">本文</label><textarea id="noteBody" placeholder="ここに自由に書いてみよう..."></textarea></div>
+   <div class="form-actions"><button class="btn primary" type="submit" id="saveNote">＋ 保存する</button><button class="btn" type="button" id="cancelEdit" hidden>キャンセル</button></div>
+  </form>
+  <div class="tools"><button class="btn" id="drawOpen">✎ お絵かき</button><button class="btn" id="exportBtn">↓ 書き出し</button><button class="btn" id="importBtn">↑ 読み込み</button><input id="importFile" type="file" accept="application/json" hidden></div>
+  <div class="hint">メモはこのブラウザに自動保存されるよ。別端末との同期にはクラウド設定が必要です。</div>
+ </section>
+ <section class="maincol">
+  <div class="sectionhead"><h3>あなたのノート</h3><span class="count" id="count">0 NOTES</span></div>
+  <div class="filters"><input class="input" id="search" placeholder="⌕ タイトル・本文・タグを検索..."><select id="categoryFilter"><option value="">すべてのカテゴリー</option><option>日常</option><option>学校</option><option>アニメ</option><option>ゲーム</option><option>音楽</option><option>アイデア</option><option>買い物</option><option>勉強</option><option>その他</option></select><select id="sortMode"><option value="new">新しい順</option><option value="old">古い順</option><option value="az">あいうえお順</option><option value="za">あいうえお逆順</option></select></div>
+  <div class="kana" id="kana"></div><div class="notes" id="notes"></div>
+ </section>
+</div>
+<div class="bottomgrid">
+ <section class="panel"><h3>♪ Music player</h3><div class="player"><div class="album">♫</div><div class="playerinfo"><b id="trackName">好きなBGMを流そう</b><small id="trackSub">音源ファイルを選んでね</small></div><div class="playercontrols"><button id="playBtn">▶</button><button id="stopBtn">■</button></div></div><div class="field" style="margin-top:14px"><label>音楽ファイル（利用許諾のある音源）</label><input class="input" id="musicFile" type="file" accept="audio/*"></div><div class="field"><label>音量</label><input class="range" id="musicVolume" type="range" min="0" max="1" step=".01" value=".55"></div><audio id="audio" loop></audio><p class="hint">しゃろうさんなどのBGMは、配布元の利用規約を確認して、許可された音源ファイルを選んでね。楽曲を無断でサイトに同梱・再配布はしません。</p></section>
+ <section class="panel"><h3>☔ Rain & appearance</h3><div class="settingslist">
+  <div class="setting"><div>雨のアニメーション<small>背景にやさしい雨を降らせる</small></div><label class="switch"><input id="rainToggle" type="checkbox" checked><span class="slider"></span></label></div>
+  <div class="setting"><div>雨の音<small>設定からいつでもオン・オフ</small></div><label class="switch"><input id="rainSoundToggle" type="checkbox"><span class="slider"></span></label></div>
+  <div class="setting"><div>ダークモード<small>落ち着いた夜色のテーマ</small></div><label class="switch"><input id="darkToggle" type="checkbox"><span class="slider"></span></label></div>
+ </div><p class="hint">雨音はブラウザ内で生成する環境音です。最初の操作後に再生できます。</p></section>
+</div>
+<footer>POYO NOTE · TAKE YOUR TIME</footer>
+</div>
+
+<div class="modal" id="loginModal"><div class="modalbox"><h3>アカウント</h3><p>メールアドレスとパスワードでログインできます。Firebaseの設定が完了するまでは、ローカルメモとして動作します。</p><div class="field"><label>メールアドレス</label><input class="input" id="email" type="email" placeholder="name@example.com"></div><div class="field"><label>パスワード</label><input class="input" id="password" type="password" placeholder="6文字以上"></div><div class="modalactions"><button class="btn" data-close="loginModal">閉じる</button><button class="btn" id="signupBtn">新規登録</button><button class="btn primary" id="signinBtn">ログイン</button></div><p id="authStatus" aria-live="polite"></p><p class="hint">アカウント認証と端末間同期を有効にするには、Firebaseプロジェクトの設定情報をHTMLに追加する必要があります。今はログイン機能は未接続です。</p></div></div>
+<div class="modal" id="settingsModal"><div class="modalbox"><h3>設定</h3><div class="settingslist">
+ <div class="setting"><div>ダークモード<small>画面の色を切り替える</small></div><label class="switch"><input id="darkToggle2" type="checkbox"><span class="slider"></span></label></div>
+ <div class="setting"><div>雨の背景<small>雨の動きを表示する</small></div><label class="switch"><input id="rainToggle2" type="checkbox" checked><span class="slider"></span></label></div>
+ <div class="setting"><div>雨の音<small>雨の環境音を再生する</small></div><label class="switch"><input id="rainSoundToggle2" type="checkbox"><span class="slider"></span></label></div>
+ </div><div class="modalactions"><button class="btn primary" data-close="settingsModal">閉じる</button></div></div></div>
+<div class="modal" id="drawModal"><div class="modalbox"><h3>お絵かきノート</h3><p>指やマウスで自由に描けるよ。描いた絵はPNGで保存できます。</p><canvas id="drawCanvas" width="900" height="520"></canvas><div class="drawtools"><label>色 <input id="drawColor" type="color" value="#456b7b"></label><label>太さ <input id="drawSize" type="range" min="1" max="28" value="5"></label><button class="btn" id="eraseBtn">消しゴム</button><button class="btn" id="clearCanvas">全消去</button></div><div class="modalactions"><button class="btn" data-close="drawModal">閉じる</button><button class="btn primary" id="downloadDrawing">PNGで保存</button></div></div></div>
+<script>
+const $=id=>document.getElementById(id), KEY='poyo-note-v1';
+let notes=JSON.parse(localStorage.getItem(KEY)||'[]'),editing=null, kanaChoice='', audioUrl=null, audioCtx=null, rainSource=null, rainGain=null, rainFilter=null, rainOn=false;
+const saveLocal=()=>localStorage.setItem(KEY,JSON.stringify(notes));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kanaRows=['あ','か','さ','た','な','は','ま','や','ら','わ'];
+function rowFor(str){let s=(str||'').trim().charAt(0);if(!s)return 'その他';s=s.normalize('NFKC');const map={'が':'か','ぎ':'か','ぐ':'か','げ':'か','ご':'か','ざ':'さ','じ':'さ','ず':'さ','ぜ':'さ','ぞ':'さ','だ':'た','ぢ':'た','づ':'た','で':'た','ど':'た','ば':'は','び':'は','ぶ':'は','べ':'は','ぼ':'は','ぱ':'は','ぴ':'は','ぷ':'は','ぺ':'は','ぽ':'は','ぁ':'あ','ぃ':'あ','ぅ':'あ','ぇ':'あ','ぉ':'あ','ゃ':'や','ゅ':'や','ょ':'や'};if(map[s])return map[s];const groups=[['あ','い','う','え','お'],['か','き','く','け','こ'],['さ','し','す','せ','そ'],['た','ち','つ','て','と'],['な','に','ぬ','ね','の'],['は','ひ','ふ','へ','ほ'],['ま','み','む','め','も'],['や','ゆ','よ'],['ら','り','る','れ','ろ'],['わ','を','ん']];for(let g of groups)if(g.includes(s))return g[0];return 'その他'}
+function sortText(a,b){return a.localeCompare(b,'ja',{sensitivity:'base'})}
+function renderKana(){const all=['すべて',...kanaRows,'その他'];$('kana').innerHTML=all.map(k=>`<button class="${kanaChoice===k?'active':''}" data-kana="${k}">${k}</button>`).join('')}
+function render(){
+ const q=$('search').value.trim().toLowerCase(),cat=$('categoryFilter').value,mode=$('sortMode').value;
+ let list=notes.filter(n=>(!cat||n.category===cat)&&(!kanaChoice||kanaChoice==='すべて'||rowFor(n.title)===kanaChoice)&&(`${n.title} ${n.body} ${n.tag} ${n.category}`.toLowerCase().includes(q)));
+ list.sort((a,b)=>mode==='old'?a.updated-b.updated:mode==='az'?sortText(a.title,b.title):mode==='za'?sortText(b.title,a.title):b.updated-a.updated);
+ $('count').textContent=`${list.length} / ${notes.length} NOTES`;
+ $('notes').innerHTML=list.length?list.map(n=>`<article class="note"><div class="notehead"><span class="tag">${esc(n.category||'その他')}${n.tag?' · '+esc(n.tag):''}</span><time>${new Date(n.updated).toLocaleDateString('ja-JP')}</time></div><h4>${esc(n.title)}</h4><p>${esc(n.body||'本文はありません。')}</p><div class="notefoot"><button data-edit="${n.id}">編集</button><button data-delete="${n.id}">削除</button></div></article>`).join(''):`<div class="empty"><b>${q||cat||kanaChoice?'見つかりませんでした':'ノートはまだ空っぽ'}</b>${q||cat||kanaChoice?'検索条件を変えてみてね。':'左のフォームから最初のメモを書いてみよう。'}</div>`;
+ renderKana();
+}
+function resetForm(){editing=null;$('noteForm').reset();$('formTitle').textContent='新しいノートを書く';$('saveNote').textContent='＋ 保存する';$('cancelEdit').hidden=true}
+$('noteForm').addEventListener('submit',e=>{e.preventDefault();let title=$('noteTitle').value.trim();if(!title)return;let obj={title,body:$('noteBody').value,category:$('noteCategory').value,tag:$('noteTag').value.trim(),updated:Date.now()};if(editing){let n=notes.find(x=>x.id===editing);Object.assign(n,obj)}else notes.unshift({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),...obj});saveLocal();resetForm();render()});
+$('cancelEdit').onclick=resetForm;
+$('notes').addEventListener('click',e=>{let ed=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');if(ed){let n=notes.find(x=>x.id===ed.dataset.edit);editing=n.id;$('noteTitle').value=n.title;$('noteBody').value=n.body;$('noteCategory').value=n.category||'その他';$('noteTag').value=n.tag||'';$('formTitle').textContent='ノートを編集';$('saveNote').textContent='変更を保存';$('cancelEdit').hidden=false;window.scrollTo({top:0,behavior:'smooth'})}if(del){let n=notes.find(x=>x.id===del.dataset.delete);if(n&&confirm(`「${n.title}」を削除する？`)){notes=notes.filter(x=>x.id!==n.id);saveLocal();render()}}});
+$('kana').addEventListener('click',e=>{let b=e.target.closest('[data-kana]');if(!b)return;kanaChoice=b.dataset.kana==='すべて'?'':b.dataset.kana;render()});
+['search','categoryFilter','sortMode'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));
+$('exportBtn').onclick=()=>{let blob=new Blob([JSON.stringify(notes,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='poyo-note-backup.json';a.click();URL.revokeObjectURL(a.href)};
+$('importBtn').onclick=()=>$('importFile').click();
+$('importFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let data=JSON.parse(await f.text());if(!Array.isArray(data))throw Error();if(confirm('読み込んだメモで現在のメモを置き換える？')){notes=data;saveLocal();render()}}catch{alert('読み込めないファイルです')}e.target.value=''};
+function showModal(id){$(id).classList.add('show')}function closeModal(id){$(id).classList.remove('show')}
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>closeModal(b.dataset.close));
+$('loginOpen').onclick=()=>showModal('loginModal');$('settingsOpen').onclick=()=>showModal('settingsModal');$('drawOpen').onclick=()=>showModal('drawModal');
+['loginModal','settingsModal','drawModal'].forEach(id=>$(id).addEventListener('click',e=>{if(e.target===$(id))closeModal(id)}));
+$('signupBtn').onclick=$('signinBtn').onclick=()=>{$('authStatus').textContent='ログイン機能はまだ未接続です。Firebaseのプロジェクト設定を追加すると有効になります。'};
+function setDark(v){document.body.classList.toggle('dark',v);$('darkToggle').checked=$('darkToggle2').checked=v;$('themeBtn').textContent=v?'☀':'☾';localStorage.setItem('poyo-dark',v?'1':'0')}
+function setRain(v){$('rainToggle').checked=$('rainToggle2').checked=v;$('rain').style.display=v?'block':'none';localStorage.setItem('poyo-rain',v?'1':'0')}
+$('themeBtn').onclick=()=>setDark(!document.body.classList.contains('dark'));
+['darkToggle','darkToggle2'].forEach(id=>$(id).onchange=e=>setDark(e.target.checked));
+['rainToggle','rainToggle2'].forEach(id=>$(id).onchange=e=>setRain(e.target.checked));
+const oldDark=localStorage.getItem('poyo-dark')==='1';setDark(oldDark);setRain(localStorage.getItem('poyo-rain')!=='0');
+/* Rain animation */
+const rc=$('rain'),ctx=rc.getContext('2d');let drops=[];function resizeRain(){rc.width=innerWidth*devicePixelRatio;rc.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);drops=Array.from({length:Math.min(150,Math.floor(innerWidth/7))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,l:10+Math.random()*18,s:3+Math.random()*5,o:.12+Math.random()*.25}))}function drawRain(){ctx.clearRect(0,0,innerWidth,innerHeight);if($('rain').style.display!=='none'){ctx.lineWidth=1;for(let d of drops){ctx.strokeStyle=`rgba(111,163,181,${d.o})`;ctx.beginPath();ctx.moveTo(d.x,d.y);ctx.lineTo(d.x-2,d.y+d.l);ctx.stroke();d.y+=d.s;d.x-=.7;if(d.y>innerHeight){d.y=-d.l;d.x=Math.random()*innerWidth}}}requestAnimationFrame(drawRain)}addEventListener('resize',resizeRain);resizeRain();drawRain();
+/* Generated soft rain ambience, only after explicit user toggle */
+async function startRainSound(){try{audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();await audioCtx.resume();const size=audioCtx.sampleRate*2,buffer=audioCtx.createBuffer(1,size,audioCtx.sampleRate),data=buffer.getChannelData(0);for(let i=0;i<size;i++)data[i]=Math.random()*2-1;rainSource=audioCtx.createBufferSource();rainSource.buffer=buffer;rainSource.loop=true;rainFilter=audioCtx.createBiquadFilter();rainFilter.type='lowpass';rainFilter.frequency.value=900;rainGain=audioCtx.createGain();rainGain.gain.value=.16;rainSource.connect(rainFilter).connect(rainGain).connect(audioCtx.destination);rainSource.start();rainOn=true}catch(e){$('rainSoundToggle').checked=false;alert('このブラウザでは雨音を再生できませんでした。')}}function stopRainSound(){if(rainSource){try{rainSource.stop()}catch{}rainSource.disconnect();rainSource=null}rainOn=false}
+function rainSwitch(v){$('rainSoundToggle').checked=$('rainSoundToggle2').checked=v;if(v)startRainSound();else stopRainSound()}
+$('rainSoundToggle').onchange=e=>rainSwitch(e.target.checked);$('rainSoundToggle2').onchange=e=>rainSwitch(e.target.checked);
+/* Music file player */
+const audio=$('audio');$('musicFile').onchange=e=>{let f=e.target.files[0];if(!f)return;if(audioUrl)URL.revokeObjectURL(audioUrl);audioUrl=URL.createObjectURL(f);audio.src=audioUrl;$('trackName').textContent=f.name;$('trackSub').textContent='選択した音源';audio.play().then(()=>$('playBtn').textContent='Ⅱ').catch(()=>{})};$('playBtn').onclick=()=>{if(!audio.src){alert('先に音楽ファイルを選んでね');return}if(audio.paused){audio.play();$('playBtn').textContent='Ⅱ'}else{audio.pause();$('playBtn').textContent='▶'}};$('stopBtn').onclick=()=>{audio.pause();audio.currentTime=0;$('playBtn').textContent='▶'};$('musicVolume').oninput=e=>audio.volume=Number(e.target.value);audio.volume=.55;
+/* Drawing pad */
+const dc=$('drawCanvas'),dctx=dc.getContext('2d');dctx.fillStyle='#fff';dctx.fillRect(0,0,dc.width,dc.height);let drawing=false,erase=false,last=null;
+function point(e){let r=dc.getBoundingClientRect();return{x:(e.clientX-r.left)*dc.width/r.width,y:(e.clientY-r.top)*dc.height/r.height}}
+dc.addEventListener('pointerdown',e=>{drawing=true;last=point(e);dc.setPointerCapture(e.pointerId)});dc.addEventListener('pointermove',e=>{if(!drawing)return;let p=point(e);dctx.strokeStyle=erase?'#ffffff':$('drawColor').value;dctx.lineWidth=Number($('drawSize').value)*(dc.width/dc.clientWidth);dctx.lineCap='round';dctx.lineJoin='round';dctx.beginPath();dctx.moveTo(last.x,last.y);dctx.lineTo(p.x,p.y);dctx.stroke();last=p});dc.addEventListener('pointerup',()=>drawing=false);dc.addEventListener('pointercancel',()=>drawing=false);
+$('eraseBtn').onclick=()=>{erase=!erase;$('eraseBtn').textContent=erase?'ペンに戻す':'消しゴム'};$('clearCanvas').onclick=()=>{if(confirm('絵を全部消す？')){dctx.fillStyle='#fff';dctx.fillRect(0,0,dc.width,dc.height)}};$('downloadDrawing').onclick=()=>{let a=document.createElement('a');a.download='poyo-note-drawing.png';a.href=dc.toDataURL('image/png');a.click()};
+/* Loading intro */
+for(let i=0;i<18;i++){let s=document.createElement('span');$('loadbar').appendChild(s)}setTimeout(()=>$('loading').classList.add('hide'),1900);
+render();
+</script>
+</body>
+</html>
